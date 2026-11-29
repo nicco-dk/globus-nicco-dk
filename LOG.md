@@ -2,6 +2,35 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 29. november 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen ny DON siden forrige kørsel, DON 629 og 630 er brugt), DGHS' mæslinger (ingen meddelelse nyere end 26. november, som er brugt), WHO SEARO nummer 23 (allerede brugt; nummer 24 gav 404), WHO WPRO nummer 1071 (allerede brugt; udgaverne 25. til 28. november gav 404), ECDC's Public health events (intet efter 26. november, som er brugt), UKHSA (intet nyt siden 27. november; ugeoversigten 26. november er brugt), NaTHNaC (intet efter 27. november, som er brugt), CIDRAP (intet nyt ud over det, de forrige kørsler brugte) og Hongkong (28. november kun en kampagne om hiv). Delene `dengue` (502), `lk` og `ont` fejlede. Desuden DGHS' dengue hos The Daily Star (se Ændret), insp.cd's liste over situationsrapporter https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=5&_fields=date,source_url (nyeste fortsat nummer 196, som er brugt), Venezuelas sundhedsministeriums bulletin for uge 45 https://mpps.gob.ve/wp-content/uploads/2026/11/Boletin-Epidemiologico-SEM-45.pdf (se Urørt), Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (fortsat redigeret 3. november), DK-VET's nyheder https://dkvet.dk/nyheder/ (intet nyt), WHO EMRO's nyheder https://www.emro.who.int/media/news/ (intet om udbrud), PAHO's epidemiologiske alarmer https://www.paho.org/en/epidemiological-alerts-and-updates (intet efter 24. november, som er brugt), søgninger efter mpox i Sindh og difteri i Marokko (se Usikkert) og https://globus.nicco.dk/konflikter.json (genereret 29. november kl. 04.23 dansk tid). RIVM's nyheder https://www.rivm.nl/nieuws gav ingen læsbar nyhedsliste ved direkte opslag. Robert Koch Instituts Epidemiologisches Bulletin er ikke læst i denne kørsel.
+
+**Ændret**
+- `dengue-bd`: 179.708 tilfælde og 530 dødsfald i 2026 efter 3 nye dødsfald (2 i Mymensingh- og 1 i Dhaka-divisionen) og 949 nye indlagte på et døgn til kl. 8 28. november. 4.464 er fortsat indlagt. DGHS gengivet af The Daily Star (UNB), offentliggjort 28. november https://www.thedailystar.net/news/healthcare/disease/news/3-more-die-dengue-949-hospitalised-24-hours-4335161 (læst i sidens rå tekst). Tallene for døgnet til 27. november er ikke fundet hos The Daily Star eller The Business Standard, så der er intet punkt for den dag. Nyt punkt, nyt punkt i talserien, `cases` og `src` opdateret.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 59 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `gul-feber-ve` (10): sundhedsministeriets bulletin for uge 45 melder ingen nye tilfælde og fortsat 17 bekræftede og 8 dødsfald, de tal hændelsen allerede har. `wnv-eu`, `dengue-eu`, `chik-fr` og `cre-eu` (11) uden nyt fra ECDC efter 20. november, `mpox-hk` (11) uden nyt fra CHP, `malaria-pa` (11) uden nyere tal end 16. november, `maesling-am` og `chik-ch` (12) uden nyt fra PAHO eller WHO, `dengue-asien` (13) uden nyt fra National Dengue Control Unit, som ikke kunne læses (se Usikkert), `hanta-ar` (17) uden ny bulletin fundet, `gul-feber-gh`, `gul-feber-ci` og `gul-feber-bf` (23) uden ny DON eller ugebulletin fra WHO AFRO, `kolera-ye` (25) uden nyt fra WHO EMRO, `shamonda-fr` (27) uden ny DON, `maesling-bg` (28) uden ny månedsopdatering fra ECDC, `difteri-ma` (30) og `mpox-pk` (31), se Usikkert. `difteri-ng` (66) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat var den nyeste ved forrige kørsel.
+
+**Mediesporet**
+- Ingen par med status afventer i https://globus.nicco.dk/konflikter.json (8 bekræftede og 85 mistanker). Intet godkendt eller afvist.
+
+**Usikkert**
+- `mpox-pk`: ingen nyere tal end 29. oktober (The Express Tribune) er fundet; artiklen https://tribune.com.pk/story/2637522/mpox-caseload-in-sindh-soars-past-100 er fra 29. oktober og allerede brugt. Kontrollen advarer om 31 dage uden nyt punkt. `live` er ikke sat til `false`, fordi Dawn skrev om et nyt tilfælde 31. oktober, så der er endnu ikke gået en måned uden nyt fra nogen kilde, og fordi ejerens afgørelse om hændelsen står åben i GENNEMGANG.md. Næste kørsel fra 30. november bør sætte `live` til `false`, hvis intet nyt er fundet.
+- `difteri-ma`: intet nyere end 30. oktober fundet hos Hespress, le360 eller Le Matin. En måned er gået 30. november. Næste kørsel bør sætte `live` til `false`, hvis intet nyt er fundet.
+- `dengue-bd`: kun The Daily Star er læst for 28. november. The Business Standard havde ingen artikel med tallene ved kørslen.
+- Sri Lankas forside https://www.dengue.health.gov.lk svarede hverken ved direkte opslag eller gennem hentningsværktøjet (forespørgslen om tilladelse blev ikke besvaret). DGHS' denguedashboard gav 502.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk på det seneste commit 4e9919f, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Intet nyt.
+
 ## 28. november 2026
 
 ### Kl. 05.20, bred gennemgang
