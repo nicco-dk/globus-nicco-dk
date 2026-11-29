@@ -31,6 +31,38 @@
 **Til gennemgang**
 - Intet nyt.
 
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen ny DON siden forrige kørsel, DON 629 og 630 er brugt), DGHS' mæslinger (tre nye meddelelser for 27., 28. og 29. november, se Ændret), ECDC's Public health events (intet efter 26. november, som er brugt), UKHSA (intet nyt siden 27. november), NaTHNaC (intet efter 27. november, som er brugt), CIDRAP (intet nyt ud over det, de forrige kørsler brugte) og Hongkong (28. november kun en kampagne om hiv). Delene `dengue` (502), `lk` og `ont` fejlede. Desuden insp.cd's liste over situationsrapporter https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=5&_fields=date,source_url (nummer 197 pr. 27. november, se Ændret), PAHO's epidemiologiske alarmer https://www.paho.org/en/epidemiological-alerts-and-updates (intet efter 24. november, som er brugt), WHO AFRO's ugebulletiner https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (uge 41 fortsat nyeste), en søgning efter Africa CDC's ugerapport (ingen ny fundet), en søgning efter mpox i Sindh (intet nyere end 31. oktober) og https://globus.nicco.dk/konflikter.json (genereret 29. november kl. 16.23 dansk tid). US CDC's mæslingetal kommer først i næste uge.
+
+**Ændret**
+- `maesling-bd`: DGHS' meddelelser 27. november https://dghs.gov.bd/pages/press-releases/6b080838862c6f28f3d2c9ed , 28. november https://dghs.gov.bd/pages/press-releases/6b08085f5d06f0834d9dc465 og 29. november https://dghs.gov.bd/pages/press-releases/6b0bc8fe16ca1df4d9ed2003 (PDF-bilagene læst som tekst og som billede af begge sider). Pr. 29. november 265.074 mistænkte og 26.687 bekræftede tilfælde, 1.283 dødsfald blandt mistænkte og 106 blandt bekræftede tilfælde, 237.647 indlagte og 228.495 udskrevne. Tre nye punkter, tre nye punkter i talserien, `cases`, `extra` og `src` opdateret. Talseriens dødstal for 28. november er tomt, se Usikkert.
+
+- `ebola-drc`: INSP's situationsrapport 197 https://insp.cd/wp-content/uploads/2026/11/SitRep_N197_27-11-2026_corrigee_VF.pdf (læst som tekst og som billede af første side og tabel 1): 12.254 bekræftede tilfælde og 6.025 bekræftede dødsfald pr. 27. november, 78 nye tilfælde (43 i Nordkivu, 32 i Ituri og 3 i Haut-Uélé) og 47 dødsfald det seneste døgn, heraf 32 i lokalsamfundet, 1.160 i isolation, 3.387 raske og fortsat 69 af 178 sundhedszoner ramt. 12.176 plus 78 giver 12.254, og 5.978 plus 47 giver 6.025. Nyt punkt, nyt punkt i talserien, `cases`, `extra` og `src` opdateret (rapport 196 står fortsat som kilde på sit eget punkt).
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 58 hændelser uden nyt i kilderne. Rundturen er afgjort i kørslen kl. 05.20.
+- `difteri-ng` (66 dage) står åben efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste og kalder udbruddet igangværende.
+- `mpox-pk` (31 dage) og `difteri-ma` (30 dage): urørt i denne kørsel, se Usikkert.
+
+**Mediesporet**
+- Afvist `PK-SA`: Pakistan sender omkring 100 soldater til Saudi-Arabien for at styrke forsvaret mod Houthi-bevægelsen under Mekka-pagten. Landene er allierede, ikke parter i kampe mod hinanden, og forbindelsen står allerede som militær støtte under `PK>SA`. Læst i sidens rå tekst: Al Jazeera (efter AFP) https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis og The Express Tribune https://tribune.com.pk/story/2642946/pakistani-troops-depart-for-saudi-arabia-after-send-off-ceremony-to-strengthen-kingdoms-defence-ispr . Den gamle linje fra 13. oktober er erstattet med den nye dato og grund.
+- Afvist `PK-YE`: samme udsendelse. Ingen rapporterede kampe mellem pakistanske styrker og Houthi-bevægelsen. Samme to artikler.
+- Afvist `AR-GB`: Havretsdomstolen ITLOS afviste Argentinas krav om at standse en olieboring ud for Falklandsøerne, en retssag. Læst i sidens rå tekst: Hürriyet Daily News https://www.hurriyetdailynews.com/argentina-loses-bid-to-halt-oil-drilling-off-falkland-229950 ; Anadolu https://aa.com.tr/en/world/international-tribunal-rejects-argentinas-bid-to-halt-oil-drilling-near-falkland-islands/4141413 er afgjort på overskrift og resumé.
+- Intet godkendt. Det var de eneste tre par med status afventer (8 bekræftede og 87 mistanker).
+
+**Usikkert**
+- `maesling-bd`: meddelelsen 28. november har 105 dødsfald blandt bekræftede tilfælde på første side og 106 i divisionstabellen (27. og 29. november har 106 begge steder), og de to sider fordeler døgnets dødsfald blandt mistænkte forskelligt på divisioner. Begge tal står i punktet, og talserien har intet dødstal for 28. november. I meddelelsen 29. november er de samlede mistænkte tilfælde, indlagte og udskrevne steget mere end døgnets nye tal; forskellen ligger i Chattogram-divisionen.
+- `mpox-pk` og `difteri-ma`: intet nyt fundet. `live` er ikke sat til `false` i denne kørsel; som kørslen kl. 05.20 skrev, bør næste kørsel fra 30. november sætte `live` til `false`, hvis intet nyt er fundet (for `mpox-pk` står ejerens afgørelse åben i GENNEMGANG.md).
+- Sri Lankas forside og DGHS' denguedashboard (502) svarede ikke ved direkte opslag. Hentningsværktøjet er ikke brugt i denne kørsel.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk på det seneste commit 77c65ff, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Intet nyt.
+
 ## 28. november 2026
 
 ### Kl. 05.20, bred gennemgang
