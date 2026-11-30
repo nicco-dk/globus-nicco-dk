@@ -44,6 +44,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - `mpox-pk` (28. november, kl. 05.20): Dawn skrev 31. oktober https://www.dawn.com/news/2041078/three-year-old-child-tests-positive-for-mpox-in-sindh , at et treårigt barn testede positiv i Karachi 30. oktober, og at Sindh har 115 tilfælde og 12 dødsfald i 2026, uden at nævne kilden til tallene. Hændelsen har 98 tilfælde og 12 dødsfald efter sundhedsministeriet gengivet af The Express Tribune pr. 29. oktober, og intet nyere er fundet. Kørslen har ikke skrevet tallet. Afgør: skal Dawns tal med som punkt mærket `, medie`, og skal `live` sættes til `false`, når en måned uden nyt er gået 29. november.
 
+- `mpox-pk` (30. november, kl. 05.20): kørslen har sat `live` til `false` efter reglen om en måned uden nyt, med et punkt i forløbet. Seneste kilde med nyt er Dawn 31. oktober, og søgninger hos The Express Tribune, Dawn, The News og Geo News gav intet nyere. Dawns 115 tilfælde og 12 dødsfald er fortsat ikke skrevet. Afgør: skal hændelsen åbnes igen, eller står lukningen.
+
 ## Repoet og driften
 
 Ingen åbne punkter.

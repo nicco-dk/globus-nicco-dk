@@ -2,6 +2,37 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 30. november 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen ny DON siden forrige kørsel, DON 629 og 630 er brugt), DGHS' mæslinger (ingen meddelelse nyere end 29. november, som er brugt), WHO SEARO nummer 23 (allerede brugt; nummer 24 gav 404), WHO WPRO nummer 1071 (allerede brugt; udgaven 27. november gav 404), ECDC's Public health events (intet efter 26. november, som er brugt), UKHSA (intet nyt siden 27. november; ugeoversigten 26. november er brugt), NaTHNaC (intet efter 27. november, som er brugt), CIDRAP (intet nyt ud over det, de forrige kørsler brugte) og Hongkong (intet om smitte). Delene `dengue` (502), `lk` og `ont` fejlede. Desuden DGHS' dengue hos The Business Standard (se Ændret), insp.cd's liste over situationsrapporter https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=5&_fields=date,source_url (nyeste fortsat nummer 197, som er brugt), ECDC's ebolaside https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda og ebolaopdateringen 26. november https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26 (tallene pr. 24. november er ældre end INSP's rapport 197; Kenya fortsat 9 tilfælde, Nigeria 1), Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (fortsat redigeret 3. november), PAHO's epidemiologiske alarmer https://www.paho.org/en/epidemiological-alerts-and-updates (intet efter 24. november, som er brugt), WHO AFRO's ugebulletiner https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (uge 41 fortsat nyeste), søgninger efter mpox i Sindh og difteri i Marokko (se Ændret) og https://globus.nicco.dk/konflikter.json (genereret 30. november kl. 04.24 dansk tid). DK-VET's nyheder https://dkvet.dk/nyheder/, RIVM's nyheder https://www.rivm.nl/nieuws, WHO EMRO's nyheder https://www.emro.who.int/media/news/ og Africa CDC's nyheder https://africacdc.org/news/ gav ingen læsbar nyhedsliste ved direkte opslag. Robert Koch Instituts Epidemiologisches Bulletin er ikke læst i denne kørsel.
+
+**Ændret**
+- `dengue-bd`: 180.686 tilfælde og 532 dødsfald i 2026 efter 2 nye dødsfald, begge i Dhaka-divisionen, og 978 nye indlagte på et døgn til kl. 8 29. november. 4.168 er fortsat indlagt. DGHS gengivet af The Business Standard, offentliggjort 29. november https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-532-2-more-die-1617571 (læst i sidens rå tekst). 179.708 plus 978 giver 180.686. Nyt punkt, nyt punkt i talserien, `cases` og `src` opdateret.
+- `difteri-ma`: `live` sat til `false` efter reglen om en måned uden nyt. Seneste punkt er 30. oktober, og søgning efter sundhedsministeriets tal hos Hespress, le360 og Le Matin gav intet nyere. Nyt punkt med kilde https://fr.hespress.com/494476-diphterie-une-trentaine-de-cas-confirmes-au-maroc-le-ministere-ecarte-tout-foyer-epidemique.html
+- `mpox-pk`: `live` sat til `false` efter reglen om en måned uden nyt. Seneste punkt er 29. oktober, seneste omtale med nyt er Dawn 31. oktober, og søgning hos The Express Tribune, Dawn, The News og Geo News gav intet nyere. Nyt punkt med kilde https://tribune.com.pk/story/2637522/mpox-caseload-in-sindh-soars-past-100 Se Til gennemgang.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 57 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ke`, `ebola-ng` og `ebola-gb` (10) uden nyt i ECDC's ebolaopdatering 26. november, `gul-feber-ve` (11) uden nyt efter bulletinen for uge 45, `wnv-eu`, `dengue-eu`, `chik-fr` og `cre-eu` (12) uden nyt fra ECDC efter 20. november, `mpox-hk` (12) uden nyt fra CHP, `malaria-pa` (12) uden nyere tal end 16. november, `maesling-am` og `chik-ch` (13) uden nyt fra PAHO eller WHO, `dengue-asien` (14) uden nyt fra National Dengue Control Unit, som ikke kunne læses (se Usikkert), `hanta-ar` (18) uden ny bulletin fundet, `gul-feber-gh`, `gul-feber-ci` og `gul-feber-bf` (24) uden ny DON eller ugebulletin fra WHO AFRO, `kolera-ye` (26) uden nyt fra WHO EMRO, `shamonda-fr` (28) uden ny DON, `maesling-bg` (29) uden ny månedsopdatering fra ECDC. `difteri-ng` (67) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste og kalder udbruddene igangværende.
+
+**Mediesporet**
+- Afvist `US>SA` (militær støtte): artiklerne beskriver ingen levering af våben, tropper eller militært udstyr fra USA til Saudi-Arabien. The Hindu https://www.thehindu.com/news/international/saudi-arabia-warns-of-potential-danger-in-yanbu-oil-hub-as-houthi-attacks-continue/article71671139.ece (rå tekst) skriver, at Saudi-Arabien beder lande fra USA til Europa om hjælp mod Houthi-bevægelsen, og nævner Egyptens, Tyrkiets og Storbritanniens bidrag. The Jerusalem Post http://www.jpost.com/middle-east/article-914337 (rå tekst) er en analyse af en saudisk-syrisk forsvarsaftale og nævner kun historiske amerikanske udsendelser. Middle East Eye https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact er afgjort på overskriften (pakistanske tropper).
+- Intet godkendt. Det var det eneste par med status afventer (8 bekræftede og 90 mistanker).
+
+**Usikkert**
+- `dengue-bd`: kun The Business Standard er læst for 29. november. The Daily Star havde ingen artikel med tallene i søgningen.
+- Sri Lankas forside https://www.dengue.health.gov.lk svarede hverken ved direkte opslag eller gennem hentningsværktøjet (robots.txt kunne ikke læses). DGHS' denguedashboard gav 502.
+- `mpox-pk` og `difteri-ma` er lukket på tavshed, ikke på en melding om, at udbruddene er slut. Kommer der nyt, åbnes de igen af en senere kørsel.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk på det seneste commit 470f272, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: `mpox-pk` er lukket, mens ejerens afgørelse om Dawns tal står åben.
+
 ## 29. november 2026
 
 ### Kl. 05.20, bred gennemgang
