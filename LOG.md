@@ -2,6 +2,38 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 1. december 2026
+
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen ny DON siden 24. november; DON 629 og 630 er brugt), DGHS' mæslinger (meddelelsen 30. november, se Ændret; ingen meddelelse for 1. december endnu), WHO SEARO nummer 23 og WHO WPRO nummer 1071 (allerede brugt), ECDC's Public health events (nye poster 30. november og 1. december, se Usikkert), UKHSA (1. december en klynge af meningitis i det sydøstlige London, ikke oprettet som hændelse), NaTHNaC (30. november Chapare-feber i Bolivia, dengue i Filippinerne og Ecuador og cVDPV2 i Kampala, se Til gennemgang), CIDRAP og Hongkong (se Ændret). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden insp.cd's liste over situationsrapporter https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=5&_fields=date,source_url (nummer 198 og 199 er nye), PAHO's epidemiologiske alarmer https://www.paho.org/en/epidemiological-alerts-and-updates (intet efter 24. november, som er brugt), WHO AFRO's ugebulletiner https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (uge 41 fortsat nyeste), Africa CDC (ingen ugerapport nyere end INSP's tal fundet i søgningen) og https://globus.nicco.dk/konflikter.json (genereret 1. december kl. 16.23 dansk tid). US CDC's mæslingetal opdateres om onsdagen og er ikke slået op.
+
+**Ændret**
+- `maesling-bd`: 266.428 mistænkte og 26.794 bekræftede tilfælde, 1.287 dødsfald blandt mistænkte og 106 blandt bekræftede tilfælde, DGHS pr. 30. november https://dghs.gov.bd/pages/press-releases/6b0d4ee5ace001488a692267 (PDF-bilaget læst som tekst og som billede). Det seneste døgn 1.354 nye mistænkte, 107 nye bekræftede og 4 dødsfald blandt mistænkte. 238.955 indlagt og 229.920 udskrevet. Nyt punkt, nyt punkt i talserien (dødstal 1.393 som summen af de to rækker), `cases`, `extra` og `src` opdateret.
+- `ebola-drc`: 12.366 bekræftede tilfælde og 6.082 bekræftede dødsfald pr. 29. november efter INSP's situationsrapport 199 https://insp.cd/wp-content/uploads/2026/11/SitRep_N199_29-11-2026_corrige_VF.pdf og 12.318 og 6.056 pr. 28. november efter situationsrapport 198 https://insp.cd/wp-content/uploads/2026/11/SitRep_N198_28-11-2026_corrige_VF-2.pdf (begge læst som tekst, 199 også som billede; tallene stemmer med døgnets nye tilfælde og dødsfald). To nye punkter, to nye punkter i talserien, `cases`, `extra` og `src` opdateret.
+- `mpox-hk`: nyt bekræftet tilfælde hos en 28-årig mand, 122 tilfælde siden 2022, 95 lokale og 27 importerede, CHP 1. december https://www.info.gov.hk/gia/general/202612/01/P2026120100687.htm Nyt punkt og ny kilde i `src`.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 57 hændelser uden nyt i kilderne. `difteri-ng` (68 dage) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste.
+
+**Mediesporet**
+- Afvist `UA>RU` (militær støtte): ingen levering af våben eller udstyr fra Ukraine til Rusland. Artiklerne handler om Kim Jong-uns statsbesøg i Kina (The Guardian https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china , The Irish Times), om Ukraines kampe mod Rusland (Al Jazeera https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory , Hürriyet Daily News) og om russiske ambitioner (Newsweek).
+- Afvist `LB-SY`: Libanons anholdelse af en tidligere syrisk general efterlyst for kemiske angreb, BBC https://www.bbc.co.uk/news/articles/cmly74nvjglzo og The New York Times https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html Ingen kampe mellem landenes styrker.
+- Afvist `IL-RU`: artiklerne handler om Israels krav om dødsstraf for en palæstinensisk fange (Al Jazeera https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law , The National) og en journalistpris (The Guardian, Al-Monitor). Rusland er ikke part.
+- Alle tre er afgjort på overskrifter og adresser, som entydigt handler om andet end kampe eller militær støtte. Intet godkendt.
+
+**Usikkert**
+- ECDC's ugerapporter 30. november om West Nile-virus, dengue og chikungunya https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00019/2026-11-30 svarede med 429 (for mange forespørgsler) ved direkte opslag. `wnv-eu`, `dengue-eu` og `chik-fr` er ikke opdateret. ECDC's poster 1. december om mpox klade Ia i Tyskland og A(H5N1) i USA er heller ikke læst af samme grund. Næste kørsel kl. 05.20 bør læse dem.
+- Kørslerne 30. november kl. 17.20 og 1. december kl. 05.20 har ikke committet. DGHS' mæslingetal for 30. november er derfor først skrevet nu, og dengue i Bangladesh efter 29. november er ikke ajourført.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk på det seneste commit 10a9084, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: Chapare-feber i Bolivia efter NaTHNaC, ikke oprettet uden myndighedskilde.
+- Nyt i GENNEMGANG.md: to planlagte kørsler uden commit.
+
 ## 30. november 2026
 
 ### Kl. 05.20, bred gennemgang

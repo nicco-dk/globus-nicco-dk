@@ -46,6 +46,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - `mpox-pk` (30. november, kl. 05.20): kørslen har sat `live` til `false` efter reglen om en måned uden nyt, med et punkt i forløbet. Seneste kilde med nyt er Dawn 31. oktober, og søgninger hos The Express Tribune, Dawn, The News og Geo News gav intet nyere. Dawns 115 tilfælde og 12 dødsfald er fortsat ikke skrevet. Afgør: skal hændelsen åbnes igen, eller står lukningen.
 
+- Chapare-feber i Bolivia (1. december, kl. 17.20): NaTHNaC https://travelhealthpro.org.uk/rss-outbreaks.php skriver 30. november, at 13 tilfælde af Chapare-blødningsfeber, heraf 6 dødsfald, er bekræftet i departementet La Paz i 2026 pr. 8. november. Bolivias sundhedsministeriums egen udmelding er ikke fundet i kørslen, og hændelsen er ikke oprettet, fordi NaTHNaC kun er en sekundær kilde. Afgør: skal Chapare i Bolivia med, og i givet fald efter hvilken myndighedskilde.
+
 ## Repoet og driften
 
 Ingen åbne punkter.
@@ -56,6 +58,8 @@ Ingen åbne punkter.
 
 
 - Kildehentning (26. november, kl. 17.20): insp.cd's situationsrapporter om ebola hedder nu fx `SitRep_N194_24-11-2026_corrige_VF.pdf`. Opslaget i Sådan hentes kilderne (`https://insp.cd/wp-json/wp/v2/media?search=SitRep_MVEBDB&per_page=5`) finder derfor kun de gamle filer op til nummer 168, og kørslerne har siden skrevet, at nummer 168 pr. 29. oktober var nyeste. Søgningen `https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=8&_fields=date,source_url` fandt nummer 188 til 194. Afgør: ret adressen i OPDATERING.md.
+
+- Manglende kørsler (1. december, kl. 17.20): der er intet commit fra kørslerne 30. november kl. 17.20 og 1. december kl. 05.20. Seneste commit før denne kørsel var 10a9084 fra 30. november kl. 05.26, så `DATA_TID` var over 36 timer gammel. Årsagen kan ikke ses fra kørslen. Afgør: tjek den planlagte opgaves historik.
 
 ## Datacentre
 
