@@ -48,6 +48,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - Chapare-feber i Bolivia (1. december, kl. 17.20): NaTHNaC https://travelhealthpro.org.uk/rss-outbreaks.php skriver 30. november, at 13 tilfælde af Chapare-blødningsfeber, heraf 6 dødsfald, er bekræftet i departementet La Paz i 2026 pr. 8. november. Bolivias sundhedsministeriums egen udmelding er ikke fundet i kørslen, og hændelsen er ikke oprettet, fordi NaTHNaC kun er en sekundær kilde. Afgør: skal Chapare i Bolivia med, og i givet fald efter hvilken myndighedskilde.
 
+- `mpox-de` (2. december, kl. 05.20): ny hændelse efter ECDC 1. december https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01 om fem tilfælde af mpox klade Ia i Hamburg og Slesvig-Holsten. ECDC skriver, at kvinden regnes som det første tilfælde, at tre af de fire mænd har haft seksuel kontakt med en kvindelig sexarbejder i Hamburg, og at virusset tyder på en fælles smittekilde eller direkte smitte. Kørslen har sat trinnet til `udbrud`, fordi smittevejen ikke er fastslået. Afgør: trinnet `smitte`, eller ingen ændring.
+
 ## Repoet og driften
 
 Ingen åbne punkter.

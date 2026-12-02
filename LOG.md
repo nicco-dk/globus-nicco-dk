@@ -2,6 +2,43 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 2. december 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen ny DON siden 24. november; DON 629 og 630 er brugt), DGHS' mæslinger (ingen meddelelse nyere end 30. november, som er brugt), WHO SEARO nummer 23 (allerede brugt), WHO WPRO nummer 1072 pr. 27. november (ingen nye humane tilfælde af A(H5N1), A(H5N6), A(H5) eller A(H3N8) 20. til 26. november), ECDC's Public health events (posterne 30. november og 1. december, se Ændret og Nye), UKHSA (klyngen af meningitis i London, ingen hændelse), NaTHNaC (1. december dengue i Den Dominikanske Republik og Sri Lanka, ebola i DR Congo med INSP's tal, som er brugt), CIDRAP og Hongkong (mpox 1. december er brugt). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden DGHS' dengue hos The Business Standard (se Ændret), Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (fortsat redigeret 3. november, intet nyt) og https://globus.nicco.dk/konflikter.json (genereret 2. december kl. 04.23 dansk tid). DK-VET's nyheder https://dkvet.dk/nyheder/ gav ingen nyhedsliste ved direkte opslag. RIVM, RKI, WHO EMRO og ECDC's MERS-opdatering 30. november er ikke læst i denne kørsel.
+
+**Ændret**
+- `dengue-bd`: 182.554 tilfælde og 535 dødsfald i 2026, DGHS gengivet af The Business Standard pr. 1. december https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-535-2-more-die-1619746 og 181.620 og 533 pr. 30. november https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-533-one-more-dies-1618741 (begge læst i sidens rå tekst). 180.686 plus 934 giver 181.620, og 181.620 plus 934 giver 182.554. To nye punkter, to nye punkter i talserien, `cases` og `src` opdateret.
+- `wnv-eu`: 2.063 lokalt erhvervede tilfælde i 236 områder i 20 lande, ECDC pr. 25. november https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00019/2026-11-30 Grækenland 464 og Frankrig 210. Nyt punkt, nyt punkt i talserien, `cases`, `extra`, `place` (236 områder, som ECDC skrev allerede 18. november) og `src` opdateret.
+- `chik-fr`: 218 lokalt erhvervede tilfælde i 32 klynger, heraf 2 aktive (Cavalaire-sur-Mer 35 og Grimaud 2), ECDC pr. 25. november https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-30 Nyt punkt, `cases`, `extra` og `src` opdateret.
+- `dengue-eu`: ingen nye tilfælde, fortsat Italien 76 og Frankrig 8, ECDC pr. 25. november https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00017/2026-11-30 Nyt punkt, nyt punkt i talserien, `cases`, `extra` og `src` opdateret.
+- `h5n1-wa`: andet humant tilfælde af A(H5N1) i Oregon, meldt af Oregon Health Authority 25. november, ECDC 1. december https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-01 Nyt punkt og ny kilde i `src`. `cases` er ikke ændret.
+- `shamonda-fr`: ECDC og EFSA's fælles risikovurdering 30. november, ECDC 1. december https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00036/2026-12-01 Nyt punkt og ny kilde i `src`.
+- `dengue-asien`: Sri Lanka 112.082 tilfælde og 82 dødsfald pr. 22. november efter National Dengue Control Unit, gengivet af NaTHNaC 1. december https://travelhealthpro.org.uk/rss-outbreaks.php , mærket sekundær. Nyt punkt og ny kilde i `src`. `cases` og talserien er ikke ændret, fordi myndighedens egen side ikke kunne læses (se Usikkert).
+
+**Nye**
+- `mpox-de`: mpox klade Ia i Hamburg og Slesvig-Holsten, fem tilfælde meldt 28. oktober til 5. november, tre indlagt, ingen nye tilfælde siden 5. november. ECDC vurderer risikoen for befolkningen som meget lav. Trin `udbrud`, kilde ECDC 1. december https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01
+
+**Urørt**
+- 53 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ke`, `ebola-ng` og `ebola-gb` (12) uden nyt efter ECDC's ebolaopdatering 26. november, `dengue-fl` (11) uden ny ugerapport fra Florida (kommer torsdag), `gul-feber-ve` (13), `cre-eu` (14), `malaria-pa` (14), `chik-ch` (15), `maesling-am` (15), `hanta-ar` (20), `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (26) og `kolera-ye` (28): ingen af de samlede kilder nævner dem, og de er ikke slået op enkeltvis i denne kørsel. Forrige rundtur var 30. november kl. 05.20.
+- `maesling-bg` (31): ECDC's månedsopdatering om mæslinger 6. november er fortsat den nyeste på listen over Public health events, og ECDC's side svarede med 429 ved opslag efter nyere udgaver. `live` står, til næste månedsopdatering er læst.
+- `difteri-ng` (69) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Ingen par med status afventer (8 bekræftede og 106 mistanker). Intet godkendt eller afvist.
+
+**Usikkert**
+- `dengue-asien`: Sri Lankas forside https://www.dengue.health.gov.lk kunne hverken hentes direkte (forbindelsen blev afbrudt) eller gennem hentningsværktøjet (robots.txt kunne ikke læses). Tallet pr. 22. november står derfor kun som punkt efter NaTHNaC.
+- `dengue-bd`: The Business Standard skriver 934 nye indlagte både for døgnet til 30. november og for døgnet til 1. december. Summerne stemmer, men The Daily Star er ikke fundet med tallene for de to dage.
+- `mpox-de`: trinnet er sat til `udbrud`, ikke `smitte`. ECDC skriver, at virusset tyder på en fælles smittekilde eller direkte smitte, men smittevejen er ikke fastslået. Se Til gennemgang.
+- ECDC svarede med 429 (for mange forespørgsler) ved flere opslag. West Nile-rapporten kom igennem ved andet forsøg.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk på det seneste commit 8bbe72c, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: trinnet for `mpox-de`.
+
 ## 1. december 2026
 
 ### Kl. 17.20, Afrika og Amerika
