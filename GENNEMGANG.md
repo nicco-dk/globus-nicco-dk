@@ -50,6 +50,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - `mpox-de` (2. december, kl. 05.20): ny hændelse efter ECDC 1. december https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01 om fem tilfælde af mpox klade Ia i Hamburg og Slesvig-Holsten. ECDC skriver, at kvinden regnes som det første tilfælde, at tre af de fire mænd har haft seksuel kontakt med en kvindelig sexarbejder i Hamburg, og at virusset tyder på en fælles smittekilde eller direkte smitte. Kørslen har sat trinnet til `udbrud`, fordi smittevejen ikke er fastslået. Afgør: trinnet `smitte`, eller ingen ændring.
 
+- `cre-am` (2. december, kl. 17.20): ny hændelse efter PAHO's epidemiologiske alarm 30. november https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf om Enterobacterales med flere carbapenemaser i Latinamerika og Caribien. Prikken er sat i Manabí i Ecuador, hvor Ecuadors IHR-kontaktpunkt 29. oktober meldte én koloniseret patient med ekstensivt resistent K. pneumoniae med tre carbapenemaser og mcr-8. Trinnet er `variant` som `cre-eu`. Afgør: hører hændelsen på siden, og skal den stå i Ecuador eller som en regional hændelse.
+
 ## Repoet og driften
 
 Ingen åbne punkter.

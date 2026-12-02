@@ -39,6 +39,34 @@
 **Til gennemgang**
 - Nyt i GENNEMGANG.md: trinnet for `mpox-de`.
 
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen ny DON siden 24. november; DON 629 og 630 er brugt), DGHS' mæslinger (ingen meddelelse nyere end 30. november, også ved andet opslag kl. 17.24), WHO SEARO nummer 23 og WHO WPRO nummer 1072 (allerede brugt), ECDC's Public health events (ny post 2. december om A(H5N1) i USA, se Ændret), UKHSA (intet om smitte uden for Storbritannien), NaTHNaC (intet efter 1. december) og CIDRAP (mæslinger i USA, se Ændret). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden insp.cd's liste over situationsrapporter https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=6&_fields=date,source_url , US CDC's mæslingeside https://www.cdc.gov/measles/data-research/index.html (gennem hentningsværktøjet), Wisconsins sundhedsministerium, PAHO's liste over alarmer og opdateringer https://www.paho.org/en/epidemiological-alerts-and-updates og https://globus.nicco.dk/konflikter.json (genereret 2. december kl. 16.23 dansk tid). WHO AFRO's ugebulletin og Africa CDC's ugerapport: intet nyere fundet ved søgning.
+
+**Ændret**
+- `ebola-drc`: 12.426 bekræftede tilfælde og 6.122 bekræftede dødsfald pr. 30. november efter INSP's situationsrapport 200 https://insp.cd/wp-content/uploads/2026/12/SitRep_N200_30-11-2026_corrige_VF.pdf (læst som tekst og som billede; 12.366 plus 60 nye giver 12.426, og 6.082 plus 40 giver 6.122). Nyt punkt, nyt punkt i talserien, `cases`, `extra` og `src` opdateret.
+- `h5n1-wa`: ECDC 2. december https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-02 oplyser efter US CDC, at det andet tilfælde i Oregon er en ansat på en malkekvægsbedrift med A(H5) i køerne og fik øjenbetændelse i uge 46, og at USA har 76 humane tilfælde af A(H5) siden 1. april 2024 pr. 27. november. Nyt punkt og ny kilde i `src`. `cases` er ikke ændret.
+- `maesling-us`: Wisconsins sundhedsministerium 1. december https://www.dhs.wisconsin.gov/news/releases/120126.htm melder delstatens fjerde dødsfald i 2026, et spædbarn i Grant County med medfødte mæslinger, og 1.143 tilfælde, 26 indlagte og 4 dødsfald i 2026. US CDC's tabel viser nu 12 dødsfald i 2026 (siden opdateret 1. december, bekræftet af CIDRAP https://www.cidrap.umn.edu/measles/wisconsin-baby-dies-congenital-measles-cdc-now-tallies-12-us-deaths ). Tallet for tilfælde er fortsat 6.039 pr. 24. november, og CDC opdaterer igen 4. december. To nye punkter, `extra` og `src` opdateret.
+
+**Nye**
+- `cre-am`: PAHO's epidemiologiske alarm 30. november https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf om Enterobacterales med flere carbapenemaser i Latinamerika og Caribien, udløst af ekstensivt resistent K. pneumoniae med tre carbapenemaser (KPC-3, NDM-1 og OXA-181) og mcr-8 hos en koloniseret patient i Manabí i Ecuador, meldt 29. oktober. Trin `variant`.
+
+**Urørt**
+- 58 hændelser uden nyt i kilderne. `difteri-ng` (69 dage) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet. `maesling-bg` (31 dage) står, til ECDC's næste månedsopdatering om mæslinger er læst.
+- Kvalitet: kontrollen gav ingen advarsler om tal i `cases` uden opgørelsesdato og ingen om ændrede gamle punkter. Koordinaterne for den nye hændelse er Portoviejo, hovedstaden i Manabí.
+
+**Mediesporet**
+- Afvist `CN-JP`: artiklerne handler om en kinesisk statsborger anholdt for at skubbe en kvinde ud foran et tog i Tokyo (BBC https://www.bbc.com/news/articles/c5n4edjzjx7jo , Fox News https://www.foxnews.com/world/chinese-national-arrested-after-19-year-old-woman-fatally-pushed-onto-train-tracks ) og om Kim Jong-uns statsbesøg i Kina (Arab News https://www.arabnews.com/world/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi-3014690 , RTÉ, Daily Mirror). Ingen kampe mellem landenes styrker. Det var det eneste par med status afventer (9 bekræftede og 114 mistanker). Intet godkendt.
+
+**Usikkert**
+- `maesling-bd`: DGHS har ingen meddelelse om mæslinger for 1. eller 2. december på listen. Tallet står pr. 30. november.
+- `maesling-us`: CIDRAP skriver, at CDC's dødstal i ugevis stod på seks, mens datasættets punkt 25. november har 9 efter CDC's side. US CDC's tal på 12 er læst gennem hentningsværktøjet og bekræftet af CIDRAP, ikke ved direkte opslag (403).
+- `cre-am`: én koloniseret patient er grundlaget for prikken i Ecuador. Se Til gennemgang.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk på det seneste commit a64ab2e, fordi add_repo ikke findes i kørslen og nicco-dk/globus-nicco-dk ikke er givet til den.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: `cre-am`, om hændelsen hører på siden og hvor prikken skal stå.
+
 ## 1. december 2026
 
 ### Kl. 17.20, Afrika og Amerika
