@@ -2,6 +2,43 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 3. december 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen ny DON siden 24. november; DON 629 og 630 er brugt), DGHS' mæslinger (ingen meddelelse nyere end 30. november, som er brugt), WHO SEARO nummer 24 pr. 30. november (ny, se Ændret; mæslingetallene for Bangladesh er de samme som DGHS' 30. november, som er brugt, og ingen nye mpox-tilfælde i regionen i uge 47 og 48), WHO WPRO nummer 1072 (allerede brugt; ingen nye humane tilfælde af fugleinfluenza 20. til 26. november), ECDC's Public health events (intet nyt efter 2. december, som er brugt), UKHSA (influenza og en klynge af meningitis i London, ingen hændelse; ugeoversigten over udbrud under overvågning er fortsat uge 47 fra 26. november), NaTHNaC (intet efter 1. december), CIDRAP (ECDC's opsummering af de fem tilfælde af A(H5N1) i Washington og Oregon, som er brugt) og Hongkong (intet om smitte). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden ECDC's månedsopdatering om kolera 24. november https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-11-24 (se Ændret), ECDC's ebolaside https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda (fortsat opdateret 26. november), WHO Kenyas situationsrapport for uge 46 https://afro.who.int/sites/default/files/2026-11/Week%2047%20Situation%20Report.pdf (intet nyt for `ebola-ke`), Argentinas Boletín Epidemiológico Nacional nr. 834 til 836 (se Ændret), Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (fortsat redigeret 3. november, intet nyt), DK-VET's nyheder https://dkvet.dk/nyheder/ (listen kunne nu læses ved direkte opslag; nyeste smittenyhed om fugleinfluenza i sæler er fra 1. oktober og står i datasættet), søgninger efter DGHS' dengue for 2. december og efter mæslinger i Bulgarien, og https://globus.nicco.dk/konflikter.json (genereret 3. december kl. 04.23 dansk tid). RIVM's nyheder https://www.rivm.nl/nieuws gav ingen nyhedsliste ved direkte opslag. Robert Koch Instituts Epidemiologisches Bulletin og WHO EMRO's nyheder er ikke læst i denne kørsel.
+
+**Ændret**
+- `dengue-bd`: WHO SEARO nummer 24 https://cdn.who.int/media/docs/default-source/searo/whe/wherepib/2026_24_searo_epi_bulletin.pdf melder 7.224 mistænkte tilfælde i uge 48, 34 procent færre end 10.964 i uge 47 og 75 procent flere end 4.133 i samme uge 2025, og 14 nye dødsfald mod 19 i uge 47 (læst i PDF'ens tekst). Nyt punkt, `extra` og `src` opdateret. `cases` er ikke ændret, fordi DGHS' dagstal for 2. december ikke er fundet hos The Business Standard eller The Daily Star.
+- `dengue-asien`: Sri Lanka 2.364 mistænkte tilfælde i uge 47 mod 1.888 i uge 46 og 1.091 i samme uge 2025, WHO SEARO nummer 24 pr. 30. november. Tal for uge 48 foreligger ikke. Nyt punkt, `extra` og `src` opdateret (nummer 23 står fortsat i `src`, fordi `extra` bygger på den).
+- `kolera-ye`: 10.790 tilfælde og 36 dødsfald i 2026 pr. 19. oktober, heraf 2.756 nye tilfælde og 9 nye dødsfald 13. til 19. oktober, ECDC's månedsopdatering 24. november efter WHO https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-11-24 10.790 minus 2.756 giver 8.034, som er WHO EMRO's tal pr. 13. oktober, så tallene hænger sammen. Nyt punkt, `cases`, `extra` og `src` opdateret.
+- `hanta-ar`: 69 tilfælde af hantavirose i 2026 til og med uge 46 mod en median på 58 i 2022 til 2025, Boletín Epidemiológico Nacional nr. 836, udgivet 30. november https://www.argentina.gob.ar/sites/default/files/2026/01/ben_836_se_46_vf.pdf (læst som tekst og som billede af tabellen). Ministeriet kalder årets forekomst inden for det forventede og de seneste fire uger over det forventede. Nyt punkt, `cases`, `extra` og `src` opdateret.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 58 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ke` (13) uden nyt i WHO Kenyas situationsrapport pr. 15. november og ECDC's ebolaside, som opdateres igen i dag; `ebola-ng` og `ebola-gb` (13) uden nyt på ECDC's ebolaside. `dengue-fl` (12) uden ny ugerapport fra Florida (kommer torsdag). `mpox-mo`, `polio-sy` og `difteri-afro` (10), `gul-feber-ve` (14), `cre-eu` og `malaria-pa` (15), `chik-ch` og `maesling-am` (16) og `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (27): ingen af de samlede kilder nævner dem, og en søgning efter malaria i Panama, mpox i Missouri og gul feber i Vestafrika gav intet nyere end datasættet. Ikke slået op i myndighedernes egne kilder i denne kørsel.
+- `maesling-bg` (32): søgningen gav intet nyere end ECDC's månedsopdatering 6. november, som kalder overvågningen aktiv. `live` står, til ECDC's næste månedsopdatering om mæslinger er læst, som forrige kørsel besluttede. Se Usikkert.
+- `difteri-ng` (70) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Afvist `RU>UA` (militær støtte, afvist igen efter udløb): ingen levering af våben, tropper eller udstyr fra Rusland til Ukraine. Artiklerne handler om krigen og Rubios udtalelser om russiske missiler over Polen (Euronews https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine , ABC https://www.abc.net.au/news/2026-12-03/rubio-ukraine-war-spreadng/107454582 , Politico Europe, Kyiv Post, The Guardian).
+- Afvist `JO-SY` (afvist igen efter udløb): artiklerne handler om den tidligere syriske general Bassam al-Hassan, der er anholdt i Libanon (BBC https://www.bbc.co.uk/news/articles/cmly74nvjglzo , Al Jazeera https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon , Arab News, Naharnet, The Jerusalem Post). Ingen kampe mellem Jordans og Syriens styrker.
+- Afvist `CN-KR`: artiklerne handler om Kim Jong-uns statsbesøg i Kina (Arab News https://www.arabnews.com/world/xi-tells-north-koreas-kim-he-has-chinas-steadfast-support-3014690 , RNZ https://www.rnz.co.nz/news/business/2935351/xi-tells-north-korea-s-kim-he-has-china-s-steadfast-support , The Star, Daily Mirror, Newsweek). Sydkorea er ikke part.
+- Alle tre er afgjort på overskrifter og adresser, som entydigt handler om andet end kampe eller militær støtte. Intet godkendt (9 bekræftede og 95 mistanker).
+
+**Usikkert**
+- `dengue-bd`: DGHS' dagstal for 2. december er ikke fundet hos The Business Standard eller The Daily Star. `cases` står pr. 1. december.
+- `maesling-bg`: 32 dage uden nyt punkt. Kørslen har ikke sat `live` til `false`, fordi forrige kørsler besluttede at vente på ECDC's næste månedsopdatering, som ventes i begyndelsen af december. Næste kørsel bør lukke hændelsen, hvis ECDC ikke melder nyt.
+- `kolera-ye`: ECDC nævner Yemen blandt landene med nye tilfælde efter 24. oktober, men afsnittet om Yemen har kun tal pr. 19. oktober.
+- `ebola-ke`: ECDC's ebolaside opdateres hver torsdag og var ikke opdateret, da kørslen læste den.
+- Kørslen arbejder gennem mikkelnicco/globus-nicco-dk på det seneste commit 6c1bcf5, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Intet nyt.
+
 ## 2. december 2026
 
 ### Kl. 05.20, bred gennemgang
