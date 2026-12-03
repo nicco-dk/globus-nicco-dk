@@ -39,6 +39,34 @@
 **Til gennemgang**
 - Intet nyt.
 
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen ny DON siden 24. november; DON 629 og 630 er brugt), DGHS' mæslinger (tre nye meddelelser for 1., 2. og 3. december, se Ændret), WHO SEARO nummer 24 og WHO WPRO nummer 1072 (allerede brugt), ECDC's Public health events (intet efter 2. december, som er brugt), UKHSA, NaTHNaC (intet efter 1. december), CIDRAP (intet nyt ud over det brugte) og Hongkong (mpox 3. december, se Ændret). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden insp.cd's liste over situationsrapporter https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=6&_fields=date,source_url (situationsrapport 201, se Ændret), UKHSA's ugeoversigt over udbrud under overvågning for uge 48, udgivet 3. december https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-48-week-ending-29-november-2026 (ebola, A(H5N1) i Kina og USA, Chapare-feber i Bolivia, mpox i Ecuador, Tyskland, Paraguay og Peru, polio i Syrien; alt undtagen Chapare står i datasættet), PAHO's liste over alarmer og opdateringer https://www.paho.org/en/epidemiological-alerts-and-updates (nyeste er alarmen 30. november, som er brugt), WHO AFRO's liste over ugebulletiner https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (nyeste er fortsat uge 41), søgning efter Africa CDC's ugerapport (intet nyere fundet) og https://globus.nicco.dk/konflikter.json (genereret 3. december kl. 16.23 dansk tid). Floridas ugerapport om arbovirus for uge 47 findes ikke endnu (404 på den faste adresseform).
+
+**Ændret**
+- `maesling-bd`: DGHS' meddelelser 1. december https://dghs.gov.bd/pages/press-releases/6b0e62db16ca1df4d9ee267d , 2. december https://dghs.gov.bd/pages/press-releases/6b10f2cfba9964213100ab74 og 3. december https://dghs.gov.bd/pages/press-releases/6b11429d3d4bbba323ed90ea (PDF-bilagene læst som tekst og som billede). Pr. 3. december 270.147 mistænkte og 27.022 bekræftede tilfælde, 1.301 dødsfald blandt mistænkte og 106 blandt bekræftede tilfælde. 266.428 plus 1.245, 1.304 og 1.170 giver 270.147, og 26.794 plus 76, 82 og 70 giver 27.022. Tre nye punkter, tre nye punkter i talserien, `cases`, `extra` og `src` opdateret. `extra` nævner også tabellen over mæslinge-røde hunde-kampagnen 2026, som meddelelsen 3. december har for første gang.
+- `ebola-drc`: 12.484 bekræftede tilfælde og 6.162 bekræftede dødsfald pr. 1. december efter INSP's situationsrapport 201 https://insp.cd/wp-content/uploads/2026/12/SitRep_N201_01-12-2026_PEC_corrigee_VF.pdf (læst som tekst og som billede; 12.426 plus 58 nye giver 12.484, og 6.122 plus 40 giver 6.162). Nyt punkt, nyt punkt i talserien, `cases`, `extra` og `src` opdateret.
+- `mpox-hk`: CHP 3. december https://www.info.gov.hk/gia/general/202612/03/P2026120300701.htm melder et importeret tilfælde hos en 25-årig mand. 123 tilfælde siden 2022, 95 lokale og 28 importerede. Nyt punkt og ny kilde i `src`. `cases` er ikke ændret, fordi CHP ikke opgør årets tal.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 59 hændelser uden nyt i kilderne. `difteri-ng` (70 dage) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste.
+- Kvalitet: kontrollen gav ingen advarsler om tal i `cases` uden opgørelsesdato og ingen om ændrede gamle punkter. Ingen nye koordinater.
+
+**Mediesporet**
+- Ingen par med status afventer (9 bekræftede og 101 mistanker). Intet godkendt eller afvist.
+
+**Usikkert**
+- `maesling-bg` (32 dage): ECDC's månedsopdatering om mæslinger er fortsat ikke kommet efter 6. november. Kørslen har ladet `live` stå, fordi forrige månedsopdatering kom 6. november, og den næste derfor ikke er forsinket endnu. Lukkes ved næste kørsel, hvis ECDC ikke har meldt nyt.
+- `maesling-bd`: tabellen over kampagnen i meddelelsen 3. december oplyser ikke, hvilken periode eller aldersgruppe den dækker. Tallene står kun i `extra`.
+- `maesling-us`: US CDC's ugentlige tal er ikke læst i denne kørsel. Forrige kørsel skrev, at CDC opdaterer 4. december.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk på det seneste commit 1a1fde2, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: myndighedskilden til Chapare-feber i Bolivia.
+
 ## 2. december 2026
 
 ### Kl. 05.20, bred gennemgang

@@ -52,6 +52,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - `cre-am` (2. december, kl. 17.20): ny hændelse efter PAHO's epidemiologiske alarm 30. november https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-epialert-resistant-enterobaterales-final.pdf om Enterobacterales med flere carbapenemaser i Latinamerika og Caribien. Prikken er sat i Manabí i Ecuador, hvor Ecuadors IHR-kontaktpunkt 29. oktober meldte én koloniseret patient med ekstensivt resistent K. pneumoniae med tre carbapenemaser og mcr-8. Trinnet er `variant` som `cre-eu`. Afgør: hører hændelsen på siden, og skal den stå i Ecuador eller som en regional hændelse.
 
+- Chapare-feber i Bolivia (3. december, kl. 17.20): UKHSA's ugeoversigt for uge 48 https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-48-week-ending-29-november-2026 bygger tallet 13 bekræftede tilfælde og 6 dødsfald i departementet La Paz i 2026 pr. 8. november på SEDES La Paz' epidemiologiske bulletin for uge 45 https://www.sedeslapaz.gob.bo/boletin-epidemiologico-semana-45/ , som svarede ved direkte opslag. UKHSA skriver, at 2 nye tilfælde blev meldt 2. til 8. november i Teoponte og Guanay, og at kontakter med høj risiko er testet negative. Bulletinens egne tal er ikke læst, og hændelsen er ikke oprettet, fordi punktet fra 1. december venter på ejeren. Afgør: skal Chapare i Bolivia med efter SEDES La Paz.
+
 ## Repoet og driften
 
 Ingen åbne punkter.
