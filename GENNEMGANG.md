@@ -54,6 +54,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - Chapare-feber i Bolivia (3. december, kl. 17.20): UKHSA's ugeoversigt for uge 48 https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-48-week-ending-29-november-2026 bygger tallet 13 bekræftede tilfælde og 6 dødsfald i departementet La Paz i 2026 pr. 8. november på SEDES La Paz' epidemiologiske bulletin for uge 45 https://www.sedeslapaz.gob.bo/boletin-epidemiologico-semana-45/ , som svarede ved direkte opslag. UKHSA skriver, at 2 nye tilfælde blev meldt 2. til 8. november i Teoponte og Guanay, og at kontakter med høj risiko er testet negative. Bulletinens egne tal er ikke læst, og hændelsen er ikke oprettet, fordi punktet fra 1. december venter på ejeren. Afgør: skal Chapare i Bolivia med efter SEDES La Paz.
 
+- WHO DON 631 (4. december, kl. 05.20): WHO udsendte 3. december en global DON om dengue, chikungunya og zika https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631 med omkring 2,5 millioner tilfælde af dengue, heraf 859.185 bekræftede og 1.503 dødsfald, og 327.086 tilfælde af chikungunya, heraf 83.660 bekræftede og 98 dødsfald i 38 lande og territorier, fra 1. januar til 30. september 2026. WHO vurderer den globale risiko som moderat og risikoen som moderat til høj i lande med aktive udbrud. Datasættet har kun regionale hændelser (`dengue-asien`, `dengue-bd`, `chik-am`, `dengue-eu`, `chik-fr`), og DON'en har ingen tal pr. region eller land. Kørslen har ikke oprettet en hændelse eller skrevet punkter. Afgør: skal DON 631 stå som punkt i de regionale hændelser, som en global hændelse, eller slet ikke.
+
 ## Repoet og driften
 
 Ingen åbne punkter.

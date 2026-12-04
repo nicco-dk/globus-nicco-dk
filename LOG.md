@@ -2,6 +2,41 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 4. december 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (delen `who` fejlede med tidsudløb, se Usikkert), DGHS' mæslinger (ingen meddelelse nyere end 3. december, som er brugt), WHO SEARO nummer 24 og WHO WPRO nummer 1072 (allerede brugt; nummer 25 og udgaven 4. december findes ikke endnu), ECDC's Public health events (intet efter 2. december, som er brugt), UKHSA (rekordmange diagnoser af hepatitis B i 2025 og den opdaterede ugeoversigt for uge 48, som er brugt), NaTHNaC (3. december mpox i Tyskland, som står i datasættet), CIDRAP (ingen ny hændelse) og Hongkong (mpox 3. december er brugt; et barn med alvorlig influenza er død, ingen hændelse). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden WHO DON 631 https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631 (ny, se Til gennemgang), Robert Koch Instituts Epidemiologisches Bulletin 48 https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/48_26.pdf?__blob=publicationFile&v=3 (se Ændret), Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (fortsat redigeret 3. november, intet nyt), DK-VET's nyheder https://dkvet.dk/nyheder/ (intet nyt efter fugleinfluenza i sæler), ECDC's månedsrapport om mæslinger og røde hunde https://measles-rubella-monthly.ecdc.europa.eu/ (data til og med september, ældre end datasættet), søgning efter RIVM's nyheder (intet om udbrud), WHO Kenyas situationsrapport for uge 47 (allerede læst), PAHO's mæslingerapport nummer 15 (ældre end datasættet), søgning efter WHO's mpox-situationsrapport (nummer 69 er brugt), søgning efter gul feber i Vestafrika, søgninger efter DGHS' dengue for 2. og 3. december hos The Business Standard og The Daily Star, og https://globus.nicco.dk/konflikter.json (genereret 4. december kl. 04.23 dansk tid).
+
+**Ændret**
+- `mpox-de`: Robert Koch Institut, Epidemiologisches Bulletin 48, 26. november: tre af de fem er raske pr. 20. november, ingen flere tilfælde af klade Ia meldt siden 5. november, og RKI kalder den heteroseksuelle smittesammenhæng usædvanlig. Nyt punkt dateret 26. november og ny kilde i `src`.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 61 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ke` (14) uden nyt i WHO Kenyas situationsrapport for uge 47; `ebola-ng` og `ebola-gb` (14), `dengue-fl` (13), `gul-feber-ve` (15), `cre-eu` og `malaria-pa` (16), `chik-ch` og `maesling-am` (17), `mpox-mo`, `polio-sy` og `difteri-afro` (11), `kolera` og `mpox` (10) og `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (28): ingen af de samlede kilder nævner dem, og søgningerne gav intet nyere end datasættet.
+- `maesling-bg` (33): se Usikkert.
+- `difteri-ng` (71) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Afvist `FR-SY`: artiklerne handler om, at Libanon har udleveret en tidligere syrisk general til Frankrig, sigtet for de kemiske angreb i 2013 (France 24 https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks , Le Monde https://www.lemonde.fr/en/international/article/2026/12/03/syrian-ex-general-accused-of-crimes-against-humanity-for-chemical-attacks-detained-in-france_6793888_4.html , Al Jazeera https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks ). En retssag, ikke kampe.
+- Afvist `GB-UA`: artiklerne handler om russiske angreb på Ukraine, hvor den britiske ambassadørbolig i Kyiv blev beskadiget (Los Angeles Times https://www.latimes.com/world-nation/story/2026-12-02/russian-attacks-in-cities-of-kyiv-kharkiv-kill-total-of-14-people-ukrainian-officials-say , The Guardian https://www.theguardian.com/world/2026/dec/03/ukraine-war-briefing-third-tanker-of-russian-diesel-allowed-under-trump-deal-shifts-away-from-us , Associated Press). Storbritannien og Ukraine er ikke parter mod hinanden.
+- Afvist `AL-RU`: artiklerne handler om Polens ønske om at skyde russiske missiler ned over Ukraine og Rubios advarsel på NATO-mødet (Los Angeles Times https://www.latimes.com/world-nation/story/2026-12-02/rubio-warns-against-widening-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato , The Independent https://www.independent.co.uk/news/world/europe/poland-nato-russian-missiles-rubio-b3096071.html , BBC https://www.bbc.com/news/articles/cqe85n2mmkg3o ). Ingen kampe mellem Albaniens og Ruslands styrker.
+- Alle tre er afgjort på overskrifter og adresser, som entydigt handler om andet end kampe. Intet godkendt (9 bekræftede og 94 mistanker).
+
+**Usikkert**
+- WHO's dataudtræk over DON svarede ikke (tidsudløb ved tre forsøg), og læserens side for DON 632 svarede heller ikke. DON 631 blev fundet ved søgning, og læserens side svarede. Det kan ikke udelukkes, at der er en nyere DON. Næste kørsel bør tjekke listen.
+- `maesling-bg` (33 dage): ECDC's månedsopdatering om mæslinger er fortsat 6. november. ECDC har udgivet den 9. oktober og 6. november, så den næste ventes omkring i dag. Kørslen har ladet `live` stå én kørsel endnu. Kl. 17.20-kørslen bør sætte `live` til `false` med et punkt, hvis ECDC ikke har meldt nyt.
+- `mpox-de`: RKI skrev 26. november, at sekventeringen af kvindens tilfælde endnu ikke forelå. ECDC skrev 1. december, at virus fra alle fem er meget nært beslægtet. Den nyeste opgørelse, ECDC's, står i `extra`.
+- `dengue-bd`: DGHS' dagstal for 2. og 3. december er ikke fundet hos The Business Standard eller The Daily Star. `cases` står pr. 1. december.
+- Sri Lankas dagstal kunne ikke hentes direkte (delen `lk` fejlede). Hentningsværktøjet er ikke prøvet i denne kørsel.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: WHO DON 631 om dengue, chikungunya og zika globalt.
+
 ## 3. december 2026
 
 ### Kl. 05.20, bred gennemgang

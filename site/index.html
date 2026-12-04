@@ -1253,9 +1253,9 @@ const LK = {
 const MONO = "'IBM Plex Mono', ui-monospace, monospace";
 
 // Datasættets dato. Sættes sammen med EVENTS ved hver opdatering. Se OPDATERING.md i repoet.
-const DATA_DATO = '2026-12-03';
+const DATA_DATO = '2026-12-04';
 // Tidspunktet for seneste gennemgang af smitteudbruddene, med tidszone. Sættes sammen med DATA_DATO. Se OPDATERING.md.
-const DATA_TID = '2026-12-03T17:26+01:00';
+const DATA_TID = '2026-12-04T05:29+01:00';
 // Vises i overskriftslinjen. Ændres kun, når måden siden opdateres på ændres.
 const DATA_STATUS = 'opdateres automatisk flere gange i døgnet';
 // Går der flere timer end dette siden DATA_TID, viser overskriftslinjen en advarsel i stedet for DATA_STATUS.
@@ -1771,8 +1771,9 @@ const EVENTS = [
  naeste:'Rykker til smitte, hvis en myndighed dokumenterer smitte fra person til person i klyngen.',
  rel:['mpox'],
  tl:[['2026-10-28','Tyskland melder fra 28. oktober til 5. november fem tilfælde af mpox klade Ia i Hamburg og Slesvig-Holsten','udbrud',['ECDC, 1. december','https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01']],
+     ['2026-11-26','Robert Koch Institut beskriver de fem tilfælde i Epidemiologisches Bulletin 48: tre er raske pr. 20. november, og der er ikke meldt flere tilfælde af klade Ia siden 5. november. RKI kalder den heteroseksuelle smittesammenhæng usædvanlig, fordi mpox i Tyskland hidtil næsten kun er set hos mænd, der har sex med mænd','',['Robert Koch Institut, Epidemiologisches Bulletin 48/2026','https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/48_26.pdf?__blob=publicationFile&v=3']],
      ['2026-12-01','ECDC beskriver klyngen: fem nært beslægtede tilfælde, ingen nye tilfælde eller smitte blandt kontakter siden 5. november. Risikoen for befolkningen i EU og EØS vurderes som meget lav','',['ECDC, 1. december','https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01']]],
- src:[['ECDC, 1. december','https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01']]},
+ src:[['ECDC, 1. december','https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01'],['Robert Koch Institut, Epidemiologisches Bulletin 48/2026','https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/48_26.pdf?__blob=publicationFile&v=3']]},
 {id:'shamonda-fr',place:'Lyon',country:'Frankrig',region:'Europa',lat:45.7640,lon:4.8357,
  disease:'Shamonda-virus hos menneske',pathogen:'Shamonda-virus (orthobunyavirus)',stage:'udbrud',live:true,
  cases:'1 bekræftet humant tilfælde, patienten døde 8. oktober, WHO DON 623 pr. 2. november',
