@@ -37,6 +37,36 @@
 **Til gennemgang**
 - Nyt i GENNEMGANG.md: WHO DON 631 om dengue, chikungunya og zika globalt.
 
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 631 fra 3. december), DGHS' mæslinger (ingen meddelelse nyere end 3. december, som er brugt; 4. december er fredag), WHO SEARO nummer 24 og WHO WPRO nummer 1072 (allerede brugt), ECDC's Public health events (ebola 3. december, H9N2 3. december og ugerapporterne om dengue, chikungunya og West Nile 4. december; ingen ny hændelse), UKHSA (ingen udbrud), NaTHNaC (intet nyere end 3. december), CIDRAP (ingen ny hændelse) og Hongkong (mpox 4. december, se Ændret). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden insp.cd's medieliste https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=6&_fields=date,source_url og situationsrapport 202, WHO AFRO's side over ugebulletiner https://afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (uge 41 er fortsat den nyeste), søgning efter Africa CDC's ugerapport (intet fundet), PAHO's side over epidemiologiske alarmer https://www.paho.org/en/epidemiological-alerts-and-updates (gav ingen tekst ved direkte opslag, se Usikkert), US CDC's mæslingeside https://www.cdc.gov/measles/data-research/ (læst med hentningsværktøjet: fortsat 6.039 tilfælde pr. 24. november og 12 dødsfald; næste opdatering 4. december er ikke ude), CIDRAP om H5N1 i Oregon og Washington https://www.cidrap.umn.edu/avian-influenza-bird-flu/report-describes-5-human-avian-flu-cases-oregon-washington (bygger på ECDC 2. december, som er brugt), ECDC's månedsrapport om mæslinger https://measles-rubella-monthly.ecdc.europa.eu/ (fortsat data til og med september) og https://globus.nicco.dk/konflikter.json (genereret 4. december kl. 16.23 dansk tid).
+
+**Ændret**
+- `ebola-drc`: INSP's situationsrapport 202 https://insp.cd/wp-content/uploads/2026/12/SitRep_N202_02-12-2026_corrige_sources-1.pdf opgør 12.550 bekræftede tilfælde og 6.209 bekræftede dødsfald pr. 2. december, efter 66 nye tilfælde og 47 dødsfald det seneste døgn (42 i Nordkivu, 21 i Ituri og 3 i Haut-Uélé), 27 af dødsfaldene i lokalsamfundet. Nyt punkt i forløbet og i talserien, `cases`, `extra` og `src` opdateret. Situationsrapport 201 står fortsat som kilde på sit eget punkt.
+- `mpox-hk`: Hongkongs sundhedsmyndighed CHP 4. december https://www.info.gov.hk/gia/general/202612/04/P2026120400493.htm melder et bekræftet tilfælde hos en 26-årig mand smittet ved seksuel kontakt med høj risiko i Hongkong. 124 tilfælde siden 2022, 96 lokale og 28 importerede. Nyt punkt og ny kilde i `src`. `cases` er ikke ændret.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 60 hændelser uden nyt i kilderne.
+- `maesling-us`: US CDC's næste opdatering er ikke ude. Tallet står pr. 24. november.
+- `difteri-ng` (71) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste.
+
+**Mediesporet**
+- Ingen par med status afventer (9 bekræftede og 99 mistanker). Intet godkendt eller afvist.
+
+**Kvalitet**
+- Koordinaterne er tjekket maskinelt mod hændelsernes egne steder i `nodes`: ingen hændelse ligger mere end 3 grader fra et af sine steder, og intet tyder på byttet længde- og breddegrad. Kontrollen viser ingen tal i `cases` uden opgørelsesdato, så der var ingen af den slags at rette. Ingen gamle punkter er ændret.
+
+**Usikkert**
+- `maesling-bg` (33 dage): morgenkørslen anbefalede at sætte `live` til `false`, hvis ECDC ikke havde meldt nyt. ECDC's seneste kilde er fra 6. november, så der er endnu ikke gået en måned uden nyt fra kilden, og ECDC's næste månedsopdatering om mæslinger kan komme hvert øjeblik. Siderne for 2. til 4. december under https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/ svarede med 429, og listen over Public health events viser ingen ny opdatering om mæslinger siden 6. november. Kørslen har ladet `live` stå. Den første kørsel fra 6. december bør sætte `live` til `false` med et punkt, hvis ECDC stadig er tavs.
+- PAHO's side over alarmer og WHO AFRO's ugebulletiner gav ingen nyere udgivelser. PAHO-siden gav ingen tekst ved direkte opslag, og hentningsværktøjet er ikke prøvet på den i denne kørsel.
+- Actions-kørslerne kan fortsat ikke læses (nicco-dk/globus-nicco-dk er ikke givet til kørslen), så udrulningen følges ved at se, om `DATA_TID` er ændret på https://globus.nicco.dk.
+
+**Til gennemgang**
+- Intet nyt.
+
 ## 3. december 2026
 
 ### Kl. 05.20, bred gennemgang
