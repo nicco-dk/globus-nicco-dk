@@ -2,6 +2,43 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 5. december 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ny DON 632 4. december, se Ændret), DGHS' mæslinger (ingen meddelelse nyere end 3. december, som er brugt), WHO SEARO nummer 24 (allerede brugt; nummer 25 svarer 404), WHO WPRO nummer 1072 (allerede brugt; udgaven 4. december svarer 404), ECDC's Public health events (ugerapporterne om dengue, chikungunya og West Nile 4. december, se Ændret; ebola og H9N2 3. december er læst af forrige kørsel), UKHSA (ingen udbrud), NaTHNaC (intet nyere end 3. december), CIDRAP (ingen ny hændelse) og Hongkong (dengue og chikungunya 4. december: tre importerede denguetilfælde, ingen hændelse; mpox 4. december er brugt). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden WHO DON 632 https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632 , insp.cd's medieliste https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=4&_fields=date,source_url (situationsrapport 202 er fortsat nyeste), Robert Koch Instituts Epidemiologisches Bulletin 49 https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/49_26.pdf?__blob=publicationFile&v=1 (se Ændret), GPEI's Polio This Week pr. 2. december https://polioeradication.org/about-polio/polio-this-week/ (se Ændret), Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (intet nyt), DK-VET's nyheder https://dkvet.dk/nyheder/ (dværgbændelorm hos ræve på Rømø og i Midtjylland, en kendt parasit hos dyr uden humane tilfælde nævnt, ingen hændelse), The Business Standards sundhedsside https://www.tbsnews.net/bangladesh/health (nyeste denguetal er 1. december, som er brugt), søgning efter ECDC's månedsopdatering om mæslinger og WHO EMRO's nyheder (intet nyt fundet) og https://globus.nicco.dk/konflikter.json (genereret 5. december kl. 04.23 dansk tid).
+
+**Ændret**
+- `ebola-drc`: WHO DON 632 4. december https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632 : samme tal som INSP pr. 2. december (12.550 bekræftede tilfælde og 6.209 dødsfald), 937 nye tilfælde og 531 dødsfald siden DON 630, aktiv smitte i 44 af 69 sundhedszoner, Kiribizi i Nordkivu ramt for første gang siden DON 630, kontaktopfølgning 81 procent. Risikoen fortsat meget høj i DR Congo og høj for Kenya og Nigeria. Nyt punkt og ny kilde i `src`. `cases` er ikke ændret.
+- `wnv-eu`: 2.070 lokalt erhvervede tilfælde i 236 områder i 20 lande, ECDC pr. 2. december https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00019/2026-12-04 Grækenland 465 og Frankrig 216. Nyt punkt, nyt punkt i talserien, `cases`, `extra` og `src` opdateret.
+- `dengue-eu`: ingen nye tilfælde, fortsat Italien 76 og Frankrig 8, én aktiv klynge i Italien, der ventes lukket 8. december, ECDC pr. 2. december https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00017/2026-12-04 Sidste ugerapport for sæsonen. Nyt punkt, nyt punkt i talserien, `cases`, `extra` og `src` opdateret.
+- `chik-fr`: ingen nye tilfælde, fortsat 218 i Frankrig, nu i 31 klynger, hvoraf to aktive i Var, ECDC pr. 2. december https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04 Sidste ugerapport for sæsonen. Nyt punkt, `cases`, `extra` og `src` opdateret.
+- `mpox-de`: RKI's Epidemiologisches Bulletin 49, 3. december: kvindens sekvens er meget nært beslægtet med de fire mænds, ingen nye tilfælde siden 5. november og ingen nye mistænkte tilfælde i omgangskredsen. Nyt punkt og ny kilde i `src`.
+- `polio`: GPEI pr. 2. december: Pakistan 10 tilfælde af vild poliovirus type 1 i 2026 (nyt i Khyber Pakhtunkhwa, lammelse 8. november), DR Congo 103 af vaccineafledt type 2, Madagaskar 6 af vaccineafledt type 1, og vaccineafledt type 2 i miljøprøver fra Kisumu og Mombasa. Nyt punkt, `cases` og `extra` opdateret.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 56 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ke`, `ebola-ng` og `ebola-gb` (15): DON 632 nævner ingen nye tilfælde uden for DR Congo; `kolera` og `kolera-ye` (11), `mpox` (11), `polio-sy` (12), `difteri-afro` (12), `chik-ch` og `maesling-am` (18), `cre-eu` og `malaria-pa` (17), `gul-feber-ve` (16), `dengue-fl` og `hanta-ar` (14), `h5n1-us` og `salmonella-eu` (10), `mpox-mo` (12) og `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (29): ingen af de samlede kilder nævner dem med nyt, og GPEI's oversigt har intet nyt for Syrien.
+- `maesling-bg` (34): se Usikkert.
+- `difteri-ng` (72) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Ingen par med status afventer (9 bekræftede og 92 mistanker). Intet godkendt eller afvist.
+
+**Usikkert**
+- `chik-fr`: ECDC skrev 32 klynger pr. 25. november https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-30 og skriver 31 pr. 2. december uden at forklare forskellen. Det gamle punkt er ikke rettet.
+- `maesling-bg` (34 dage): ECDC's side for mæslinger under Public health events svarede 429, og søgningen fandt ingen månedsopdatering efter 6. november. Kørslen følger forrige kørsels beslutning: den første kørsel fra 6. december sætter `live` til `false` med et punkt, hvis ECDC stadig er tavs.
+- `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (29 dage): seneste kilde er WHO DON 624 fra 6. november. Næste kørsel bør søge efter nyt og ellers lukke dem efter reglen om en måned uden nyt.
+- Sri Lankas forside https://www.dengue.health.gov.lk kunne hverken hentes direkte (ingen forbindelse) eller med hentningsværktøjet (forespørgslen om tilladelse blev ikke besvaret).
+- `dengue-bd`: DGHS' dagstal efter 1. december er ikke fundet hos The Business Standard eller The Daily Star. `cases` står pr. 1. december.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Intet nyt.
+
 ## 4. december 2026
 
 ### Kl. 05.20, bred gennemgang
