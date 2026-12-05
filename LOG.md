@@ -39,6 +39,35 @@
 **Til gennemgang**
 - Intet nyt.
 
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 632 fra 4. december, som morgenkørslen brugte), DGHS' mæslinger (to nye meddelelser, 4. og 5. december, se Ændret), WHO SEARO nummer 24 og WHO WPRO nummer 1072 (allerede brugt), ECDC's Public health events (intet efter 4. december, som er brugt), UKHSA (ingen udbrud), NaTHNaC (intet nyere end 3. december), CIDRAP (ECDC's opsummering af de fem humane H5N1-tilfælde i Washington og Oregon, som står i `h5n1-wa`; Wisconsins dødsfald, som står i `maesling-us`) og Hongkong (intet nyt efter 4. december). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden US CDC's mæslingeside https://www.cdc.gov/measles/data-research/index.html (opdateret 4. december, se Ændret), PAHO's liste over alarmer og opdateringer https://www.paho.org/en/epidemiological-alerts-and-updates (ny opdatering om arenavirus 4. december, se Til gennemgang), WHO AFRO's side over ugebulletiner https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (uge 41 er fortsat den nyeste), søgning efter Africa CDC's ugentlige rapport (intet nyere fundet) og https://globus.nicco.dk/konflikter.json (genereret 5. december kl. 16.23 dansk tid).
+
+**Ændret**
+- `maesling-bd`: DGHS' meddelelser 4. december https://dghs.gov.bd/pages/press-releases/6b140ebf9d4612de64d454cd og 5. december https://dghs.gov.bd/pages/press-releases/6b140f383d4bbba323edbe57 : 272.108 mistænkte og 27.128 bekræftede tilfælde, 1.308 dødsfald blandt mistænkte og 106 blandt bekræftede tilfælde pr. 5. december. Døgnet til 4. december gav 1.094 nye mistænkte, 53 nye bekræftede og 2 dødsfald blandt mistænkte, døgnet til 5. december 867 nye mistænkte, 53 nye bekræftede og 5 dødsfald blandt mistænkte. Tallene er læst i PDF-bilagene både som tekst og som billede, og de bekræftede i alt stemmer med divisionstabellerne. To nye punkter i forløbet og i talserien, `cases`, `extra` (dødsfald, indlagte og udskrevne) og `src` opdateret.
+- `maesling-us`: US CDC opgør 6.943 bekræftede tilfælde i 2026 pr. 3. december, heraf 6.924 meldt af 47 jurisdiktioner og 19 hos internationale besøgende. 43 udbrud, og 95 procent af tilfældene (6.613 af 6.943) hører til et udbrud. Tabellen over dødsfald har fortsat 12 i 2026. Siden er læst to gange uafhængigt med hentningsværktøjet. Nyt punkt i forløbet og i talserien, `cases`, `extra` og `src` opdateret.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 54 hændelser uden nyt i kilderne.
+- `difteri-ng` (72) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste.
+- `maesling-bg` (34) og `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (29): ingen nyt fundet. Kørslen følger morgenkørslens plan og lader dem stå til kørslerne 6. december.
+
+**Mediesporet**
+- `EG-SA` afvist på ny (dato 5. december): Egypten er kun nævnt, fordi to egyptiske indbyggere blev såret af nedfaldne dele fra et nedskudt Houthi-krydsermissil over Riyadh 3. december. Læst: https://www.naharnet.com/stories/en/324183-saudi-agency-says-4-injured-by-debris-from-downed-houthi-missile og https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war (desuden Anadolu og Geo News med samme oplysning). Intet godkendt. 9 bekræftede og 97 mistanker står uændret.
+
+**Kvalitet**
+- Koordinaterne er tjekket maskinelt for de 33 hændelser med steder i `nodes`: ingen ligger mere end 3 grader fra et af sine steder, og intet tyder på byttet længde- og breddegrad. Kontrollen viser ingen tal i `cases` uden opgørelsesdato. Ingen gamle punkter er ændret.
+
+**Usikkert**
+- PAHO's opdatering om arenavirus kunne ikke læses med hentningsværktøjet (forespørgslen om tilladelse blev ikke besvaret), men siden og PDF'en kunne hentes direkte.
+- Actions-kørslerne kan fortsat ikke læses (nicco-dk/globus-nicco-dk er ikke givet til kørslen), så udrulningen følges ved at se, om `DATA_TID` er ændret på https://globus.nicco.dk.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: Chapare-feber i Bolivia har nu en myndighedskilde i PAHO's opdatering 4. december. Hændelsen er ikke oprettet.
+
 ## 4. december 2026
 
 ### Kl. 05.20, bred gennemgang
