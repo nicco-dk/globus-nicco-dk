@@ -1253,9 +1253,9 @@ const LK = {
 const MONO = "'IBM Plex Mono', ui-monospace, monospace";
 
 // Datasættets dato. Sættes sammen med EVENTS ved hver opdatering. Se OPDATERING.md i repoet.
-const DATA_DATO = '2026-12-05';
+const DATA_DATO = '2026-12-06';
 // Tidspunktet for seneste gennemgang af smitteudbruddene, med tidszone. Sættes sammen med DATA_DATO. Se OPDATERING.md.
-const DATA_TID = '2026-12-05T17:29+01:00';
+const DATA_TID = '2026-12-06T05:31+01:00';
 // Vises i overskriftslinjen. Ændres kun, når måden siden opdateres på ændres.
 const DATA_STATUS = 'opdateres automatisk flere gange i døgnet';
 // Går der flere timer end dette siden DATA_TID, viser overskriftslinjen en advarsel i stedet for DATA_STATUS.
@@ -1847,6 +1847,18 @@ const EVENTS = [
      ['2026-11-01','Statens Serum Institut har ikke meldt nye tilfælde siden 1. oktober. Udbruddet står fortsat på listen over aktuelle sygdomsudbrud, men siden er ikke opdateret i en måned, og hændelsen markeres derfor som ikke længere i udvikling','',['Statens Serum Institut','https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/arkiv/2026_salmonella-enteritidis-i-danmark']],
      ['2026-11-03','Statens Serum Institut flytter udbruddet til udbrudsarkivet, hvilket ifølge instituttet sker, når efterforskningen er afsluttet. 33 tilfælde registreret mellem 18. april og 9. september. Patienterne kunne kobles til samme leverandør af skolemad, men en specifik smittekilde er ikke fundet','',['Statens Serum Institut, udbrudsarkiv','https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/arkiv/2026_salmonella-enteritidis-i-danmark']]],
  src:[['Statens Serum Institut, udbrudsarkiv','https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/arkiv/2026_salmonella-enteritidis-i-danmark'],['Food Safety News, medie','https://www.foodsafetynews.com/2026/10/denmark-reopens-outbreak-investigation-after-new-cases-reported/']]},
+
+{id:'salmonella-st19-dk',place:'Hele landet',country:'Danmark',region:'Europa',lat:55.95,lon:9.9,
+ disease:'Salmonellose',pathogen:'Salmonella Typhimurium, sekvenstype 19',stage:'udbrud',live:true,
+ cases:'12 tilfælde registreret mellem 26. oktober og 17. november, Statens Serum Institut pr. 4. december',
+ extra:'6 mænd og 6 kvinder mellem 8 og 82 år med en medianalder på 27 år, heraf fire børn mellem 8 og 11 år. Patienterne bor i hele landet: Region Hovedstaden 4, Nordjylland 3, Syddanmark 3, Midtjylland 1 og Sjælland 1. Bakterierne fra patienterne er meget nært genetisk beslægtede ved helgenomsekventering, Statens Serum Institut pr. 4. december.',
+ note:'Udbrud med samme type Salmonella Typhimurium i Danmark. Statens Serum Institut, Fødevarestyrelsen og DTU Fødevareinstituttet efterforsker udbruddet i Den Centrale Udbrudsgruppe.',
+ gap:'Smittekilden er endnu ikke identificeret.',
+ rel:['salmonella-dk'],
+ naeste:'Lukkes, når smittekilden er fundet og fjernet, eller når Statens Serum Institut flytter udbruddet til udbrudsarkivet.',
+ tl:[['2026-10-26','Statens Serum Institut registrerer det første af 12 tilfælde med samme type Salmonella Typhimurium ST19. Det seneste registreres 17. november','udbrud',['Statens Serum Institut','https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/2026_-udbrud-med-salmonella-typhimurium']],
+     ['2026-12-04','Statens Serum Institut opdaterer udbrudssiden: 12 tilfælde i hele landet, smittekilden er endnu ikke identificeret, og efterforskningen pågår','',['Statens Serum Institut','https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/2026_-udbrud-med-salmonella-typhimurium']]],
+ src:[['Statens Serum Institut','https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/2026_-udbrud-med-salmonella-typhimurium']]},
 
 {id:'botulisme-dk',place:'Region Sjælland',country:'Danmark',region:'Europa',lat:55.45,lon:11.75,
  disease:'Botulisme efter behandling med botulinumtoksin',pathogen:'Botulinumtoksin, forgiftning og ikke smitte',stage:'udbrud',
@@ -2550,7 +2562,7 @@ const EVENTS = [
  src:[['WHO DON 624','https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624']]},
 
 {id:'maesling-bg',place:'Vratsa',country:'Bulgarien',region:'Europa',lat:43.2047,lon:23.5528,
- disease:'Mæslinger',pathogen:'Measles morbillivirus',stage:'udbrud',live:true,
+ disease:'Mæslinger',pathogen:'Measles morbillivirus',stage:'udbrud',live:false,
  cases:'592 bekræftede tilfælde i 2026 pr. uge 44, ECDC 6. november',
  extra:'De fleste tilfælde hører til et udbrud der begyndte i marts 2026, og antallet er faldet de seneste uger. Pr. uge 40 var tallet 580. Over 80.000 doser MFR-vaccine er givet som led i indsatsen. I 2025 havde Bulgarien 2 tilfælde. I april lå de fleste tilfælde i regionen Vratsa efter sundhedsmyndighederne gengivet af medier. Det skrev ECDC i ugerapporten for uge 16.',
  note:'Mæslingeudbrud i Bulgarien siden marts 2026, med de fleste tilfælde i regionen Vratsa i foråret. Udbruddet er aftagende.',
@@ -2560,7 +2572,8 @@ const EVENTS = [
  pts:[['2026-04-12',104,null],['2026-10-04',580,null],['2026-11-01',592,null]],
  tl:[['2026-04-12','104 tilfælde pr. uge 15, de fleste i regionen Vratsa efter sundhedsmyndighederne gengivet af medier','udbrud',['ECDC ugerapport uge 16','https://www.ecdc.europa.eu/sites/default/files/documents/Communicable-disease-threats-report-week-16-2026.pdf']],
      ['2026-10-04','580 tilfælde pr. uge 40. Udbruddet er aftagende, og over 80.000 doser MFR-vaccine er givet','',['ECDC 9. oktober','https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-10-09']],
-     ['2026-11-01','592 bekræftede tilfælde pr. uge 44. Antallet er faldet de seneste uger','',['ECDC 6. november','https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-11-06']]],
+     ['2026-11-01','592 bekræftede tilfælde pr. uge 44. Antallet er faldet de seneste uger','',['ECDC 6. november','https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-11-06']],
+     ['2026-12-06','ECDC har ikke meldt nyt om mæslinger i Bulgarien siden månedsopdateringen 6. november, og andet nyt er ikke fundet. Udbruddet var aftagende, og hændelsen markeres derfor som ikke længere i udvikling','',['ECDC 6. november','https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-11-06']]],
  src:[['ECDC 6. november','https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-11-06'],['ECDC 9. oktober','https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-10-09']]},
  {id:'hanta-ar',place:'Sted ikke oplyst',country:'Argentina',region:'Amerika',lat:-38.4161,lon:-63.6167,
   disease:'Hantavirus',pathogen:'Orthohantavirus',stage:'udbrud',live:true,

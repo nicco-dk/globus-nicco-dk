@@ -2,6 +2,39 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 6. december 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 632 fra 4. december, som er brugt), DGHS' mæslinger (ingen meddelelse nyere end 5. december, som er brugt), WHO SEARO nummer 24 og WHO WPRO nummer 1072 (allerede brugt), ECDC's Public health events (intet efter 4. december, som er brugt), UKHSA (ingen udbrud; ugeoversigten over udbrud under overvågning er fortsat uge 48), NaTHNaC (intet nyere end 3. december), CIDRAP (WHO's nye variant PJ.2.1, se Usikkert; ingen ny hændelse) og Hongkong (intet om smitte). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (redigeret 4. december, se Nye), DK-VET's nyheder https://dkvet.dk/nyheder/ (gav ingen nyhedsliste ved direkte opslag), WHO DON 624 om gul feber https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624 (se Urørt), WHO's risikovurdering af PJ.2.1 https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/19112026_pj.2.1_initial_risk_evaluation.pdf , søgning efter ECDC's månedsopdatering om mæslinger (intet efter 6. november; siden https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003 svarede 429), The Daily Stars og The Business Standards sundhedssider (nyeste denguetal er fra før 1. december, som er brugt), søgning efter WHO EMRO's nyheder (intet om udbrud) og https://globus.nicco.dk/konflikter.json (genereret 6. december kl. 05.23 dansk tid).
+
+**Ændret**
+- `maesling-bg`: `live` sat til `false` med et punkt dateret 6. december. ECDC's seneste månedsopdatering er fra 6. november https://www.ecdc.europa.eu/en/public-health-events/2011-eip-00003/2026-11-06 , og søgningen fandt intet nyere. Det følger planen fra kørslerne 4. og 5. december og reglen om en måned uden nyt.
+
+**Nye**
+- `salmonella-st19-dk`: Statens Serum Institut https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/2026_-udbrud-med-salmonella-typhimurium (redigeret 4. december) har registreret 12 tilfælde af samme type Salmonella Typhimurium ST19 mellem 26. oktober og 17. november, 6 mænd og 6 kvinder mellem 8 og 82 år, bosat i hele landet. SSI, Fødevarestyrelsen og DTU Fødevareinstituttet efterforsker, og smittekilden er ikke fundet. Trin `udbrud`, prikken midt i landet.
+
+**Urørt**
+- 61 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ke`, `ebola-ng` og `ebola-gb` (16), `kolera`, `kolera-ye` og `mpox` (12), `polio-sy`, `difteri-afro` og `mpox-mo` (13), `chik-ch` og `maesling-am` (19), `cre-eu` og `malaria-pa` (18), `gul-feber-ve` (17), `dengue-fl` og `hanta-ar` (15), `h5n1-us` og `salmonella-eu` (11), `chik-am` og `gul-feber-ss` (10): ingen af de samlede kilder nævner dem med nyt.
+- `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (30) står åbne efter undtagelsen i reglen om `live`: WHO's seneste rapport, DON 624, skriver, at smitten med gul feber fortsætter i WHO's afrikanske region med den seneste aktivitet i Vestafrika, og at fortsat smitte og nye tilfælde er sandsynlige. Søgning efter nyere tal gav intet.
+- `difteri-ng` (73) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Afvist `IR-JO`: artiklerne handler om et amerikansk F-16-fly, der styrtede ned ved Hormuzstrædet. Jordan er kun nævnt, fordi et iransk angreb på en base i Jordan i september beskadigede amerikanske fly (Al Jazeera https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war , Arab News https://www.arabnews.com/middle-east/f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-and-a-drone-boat-helps-rescue-the-pilot-3015288 ).
+- Afvist `AU-US`: artiklerne handler om et hundeangreb i Virginia, en australsk drabssag og et aktieopkøb (The Independent https://www.independent.co.uk/news/world/americas/virginia-dog-attack-cane-corso-b3097317.html , ABC https://www.abc.net.au/news/2026-12-05/mark-of-a-murderer-colleen-egan-andrew-mallard-simon-rochford/107405638 , The Sydney Morning Herald https://www.smh.com.au/business/companies/us-fund-raids-shares-of-australian-gas-giant-santos-20261202-p61iy9.html ). Afgjort på overskrifter og adresser.
+- `SY-YE` står som afventer, se Usikkert og Til gennemgang. Intet godkendt (7 bekræftede og 99 mistanker).
+
+**Usikkert**
+- `SY-YE`: fire syriske officerer blev dræbt 3. december på en flådebase i Saudi-Arabien. Syrien og Saudi-Arabien kalder det officielt en ulykke under en fælles øvelse, mens syriske embedsmænd over for Reuters og en Houthi-rådgiver over for AFP siger, at det var et Houthi-missilangreb (BBC https://www.bbc.co.uk/news/articles/cmwy8161dg59o ). Financial Times og The New York Times kunne ikke læses. Ophavet er officielt omstridt, og oplysningen kommer gennem nyhedsbureauer, så parret er hverken godkendt eller afvist.
+- Covid-19, variant PJ.2.1: WHO vurderer den ekstra risiko som lav. Ikke taget med, se Til gennemgang.
+- Sri Lankas forside https://www.dengue.health.gov.lk kunne hverken hentes direkte (forbindelsen blev afbrudt) eller med hentningsværktøjet (forespørgslen om tilladelse blev ikke besvaret). `dengue-asien` har fortsat Sri Lankas tal pr. 30. oktober i `cases`.
+- `dengue-bd`: DGHS' dagstal efter 1. december er ikke fundet hos The Business Standard eller The Daily Star. `cases` står pr. 1. december.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk, fordi add_repo ikke findes i kørslen, og Actions-kørslerne kan ikke læses. Udrulningen følges ved at se, om `DATA_TID` er ændret på https://globus.nicco.dk.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: `SY-YE` (godkend eller afvis), `salmonella-st19-dk` (skal lokale fødevarebårne udbrud med), `maesling-bg` (lukket efter en måned uden nyt) og covid-varianten PJ.2.1.
+
 ## 5. december 2026
 
 ### Kl. 05.20, bred gennemgang
