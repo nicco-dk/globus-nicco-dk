@@ -35,6 +35,37 @@
 **Til gennemgang**
 - Nyt i GENNEMGANG.md: `SY-YE` (godkend eller afvis), `salmonella-st19-dk` (skal lokale fødevarebårne udbrud med), `maesling-bg` (lukket efter en måned uden nyt) og covid-varianten PJ.2.1.
 
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 632 fra 4. december), DGHS' mæslinger (ingen meddelelse nyere end 5. december, som er brugt; hentet igen kl. 17.24), WHO SEARO nummer 24 og WHO WPRO nummer 1072 (allerede brugt), ECDC's Public health events (intet efter 4. december), UKHSA (ingen udbrud), NaTHNaC (intet nyere end 3. december), CIDRAP (ingen ny hændelse) og Hongkong (intet om smitte). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden insp.cd's medieliste https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=4&_fields=date,source_url (situationsrapport 203 og 204 er nye, se Ændret), WHO's ugentlige situationsrapport for Kenya, uge 48 https://www.afro.who.int/sites/default/files/2026-12/Week%2048%20Situation%20Report.pdf (se Ændret), WHO AFRO's side over ugebulletiner https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (uge 41 er fortsat den nyeste), PAHO's liste over alarmer og opdateringer https://www.paho.org/en/epidemiological-alerts-and-updates (intet efter arenavirus 4. december), søgning efter Africa CDC's ugentlige rapport (intet nyere fundet), US CDC's mæslingeside (svarer 403 ved direkte opslag; opdateres om onsdagen, og tallet pr. 3. december er brugt) og https://globus.nicco.dk/konflikter.json (genereret 6. december kl. 16.23 dansk tid).
+
+**Ændret**
+- `ebola-drc`: INSP's situationsrapport 203 https://insp.cd/wp-content/uploads/2026/12/SitRep_N203_03-12-2026_corrige.pdf opgør 12.617 bekræftede tilfælde og 6.258 bekræftede dødsfald pr. 3. december (67 nye tilfælde og 49 dødsfald på et døgn), og situationsrapport 204 https://insp.cd/wp-content/uploads/2026/12/SitRep_N204_04-12-2026_corrige_VF.pdf opgør 12.668 og 6.289 pr. 4. december (51 nye tilfælde og 31 dødsfald, heraf 20 i lokalsamfundet; 33 i Nordkivu, 15 i Ituri og 3 i Haut-Uélé). Ingen nye sundhedszoner, fortsat 69 af 178 i otte provinser. Tallene er læst i PDF'erne både som tekst og som billede af forsiden. To nye punkter i forløbet og i talserien, `cases` og `extra` opdateret, og i `src` er situationsrapport 202 erstattet af 204. Punktet 2. december bærer selv rapport 202.
+- `ebola-ke`: WHO's situationsrapport for Kenya, uge 48: fortsat 9 bekræftede tilfælde, 2 dødsfald og 7 raske pr. 29. november, intet nyt tilfælde siden 19. oktober, og alle 118 kontakter i Kenya har afsluttet opfølgningen. Nedtællingen på 42 dage var på dag 19 den 30. november. Nyt punkt, `cases` og `src` opdateret.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 61 hændelser uden nyt i kilderne.
+- `difteri-ng` (73) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste.
+
+**Mediesporet**
+- Afvist `CA-PK`: artiklerne handler om baluchiske separatisters angreb på Barricks mineprojekt Reko Diq i Balochistan, hvor otte gidsler blev dræbt. Canada er kun nævnt som mineselskabets hjemland (Deutsche Welle https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501 , NPR/Associated Press https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8 , CBC https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456 ).
+- Afvist `EG-SD` på ny (det tidligere afslag fra 13. oktober var udløbet): artiklerne handler om kampene i Blue Nile mellem Sudans hær og RSF med SPLM-N, og Egypten nævnes ikke (Radio Dabanga https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes , Anadolu https://aa.com.tr/en/africa/-sudan-says-army-forces-repel-rsf-attack-in-blue-nile/4144244 ; The National https://www.thenationalnews.com/news/mena/2026/12/06/fighting-in-sudans-blue-nile-region-displaces-50000-families/ gav kun sidens ramme).
+- `SY-YE` står fortsat som afventer og venter på ejerens afgørelse i GENNEMGANG.md. Den eneste nye artikel (Arab News 6. december) handler om anholdelser for en massakre i Quneitra i 2013. Intet godkendt (7 bekræftede og 103 mistanker).
+
+**Kvalitet**
+- Kontrollen viser ingen tal i `cases` uden opgørelsesdato og ingen ændrede gamle punkter. Eneste advarsel er `difteri-ng`, se Urørt. Koordinaterne for de to ændrede hændelser er uændrede.
+
+**Usikkert**
+- `ebola-drc`: tekstlaget i situationsrapport 203 har to tal for patienter i isolation, 1.117 og 1.197, mens billedet af siden kun viser 1.117. Tallet er ikke skrevet.
+- `ebola-ke`: WHO skriver, at nedtællingen begyndte 12. november, mens punkterne 11. og 20. november knytter den til 11. november. Se Til gennemgang.
+- Actions-kørslerne kan fortsat ikke læses (nicco-dk/globus-nicco-dk er ikke givet til kørslen), så udrulningen følges ved at se, om `DATA_TID` er ændret på https://globus.nicco.dk.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: `ebola-ke`, dato for nedtællingens start.
+
 ## 5. december 2026
 
 ### Kl. 05.20, bred gennemgang

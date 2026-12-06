@@ -65,6 +65,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - Covid-19, variant PJ.2.1 (6. december, kl. 05.20): WHO har 19. november udpeget PJ.2.1 som variant under overvågning og vurderer den ekstra risiko som lav globalt https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/19112026_pj.2.1_initial_risk_evaluation.pdf Andelen steg fra 1,0 procent i uge 33 til 11,6 procent i uge 41, mest i Canada og USA. Datasættet har ingen covid-hændelser, og varianten er ikke taget med. Afgør: skal nye varianter, som WHO overvåger, stå på siden.
 
+- `ebola-ke` (6. december, kl. 17.20): WHO's ugentlige situationsrapport for Kenya, uge 48 https://www.afro.who.int/sites/default/files/2026-12/Week%2048%20Situation%20Report.pdf , skriver, at nedtællingen på 42 dage begyndte 12. november. Punkterne 11. og 20. november (ECDC og WHO DON 630) knytter nedtællingen til udskrivningen 11. november. Med 12. november som dag 1 slutter nedtællingen 23. december. Kørslen har ikke rettet de gamle punkter. Afgør: hvilken dato skal bruges, når udbruddet lukkes.
+
 ## Repoet og driften
 
 Ingen åbne punkter.
