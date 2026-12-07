@@ -2,6 +2,37 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 7. december 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 632 fra 4. december, som er brugt), DGHS' mæslinger (ingen meddelelse nyere end 5. december, som er brugt), WHO SEARO nummer 24 (allerede brugt), WHO WPRO nummer 1073 fra 4. december https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261204.pdf (ingen nye humane tilfælde af fugleinfluenza 27. november til 3. december), ECDC's Public health events (intet efter 4. december, som er brugt), UKHSA (kun rutineudgivelser), NaTHNaC (intet nyere end 3. december), CIDRAP (ingen ny hændelse) og Hongkong (intet om smitte). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden insp.cd's medieliste https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=4&_fields=date,source_url (situationsrapport 204 er fortsat nyeste og brugt), ECDC's ebolaside https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda (opdateret 4. december med tal pr. 2. december, ældre end INSP's rapport 204), Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (intet nyt efter salmonellaudbruddet), DK-VET's nyheder https://dkvet.dk/nyheder/ (intet nyt), The Daily Star https://www.thedailystar.net/news/bangladesh/news/dengue-cases-fall-threat-persists-4352981 (DGHS: mindst 2 dødsfald og 2.574 indlagte med dengue 1. til 3. december, men intet samlet tal for året), søgning efter nyt fra WHO, WHO AFRO, WHO EMRO og PAHO (intet nyt efter 4. december) og https://globus.nicco.dk/konflikter.json (genereret 7. december kl. 04.24 dansk tid).
+
+**Ændret**
+- Ingen hændelser. Kun `DATA_DATO` og `DATA_TID`.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 63 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ng` og `ebola-gb` (17), `kolera`, `kolera-ye` og `mpox` (13), `polio-sy`, `difteri-afro` og `mpox-mo` (14), `chik-ch` og `maesling-am` (20), `cre-eu` og `malaria-pa` (19), `gul-feber-ve` (18), `dengue-fl` og `hanta-ar` (16), `h5n1-us` og `salmonella-eu` (12), `chik-am` og `gul-feber-ss` (11): ingen af de samlede kilder nævner dem med nyt.
+- `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (31) står åbne efter undtagelsen i reglen om `live`: WHO's seneste rapport, DON 624, kalder smitten i WHO's afrikanske region fortsat. Se Usikkert.
+- `difteri-ng` (74) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Afvist `PK-ZA`: artiklerne handler om angrebet fra militante på mineprojektet Reko Diq i Balochistan, hvor to sydafrikanske ansatte var blandt de dræbte. Sydafrika er kun nævnt, fordi borgere fra landet var blandt ofrene (Deutsche Welle https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476 , Punch https://punchng.com/nigeria-condemns-killing-of-south-africans-in-pakistan/ , The Kathmandu Post efter Reuters https://kathmandupost.com/world/2026/12/06/australian-south-african-nationals-among-eight-killed-in-pakistan-s-barrick-s-gold-mine-attack ).
+- `SY-YE` står fortsat som afventer og venter på ejerens afgørelse i GENNEMGANG.md. Ingen nye artikler efter 6. december. Intet godkendt (7 bekræftede og 101 mistanker).
+
+**Usikkert**
+- `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh`: DON 624 fra 6. november er nu 31 dage gammel og er den eneste kilde, der holder hændelserne åbne. Ingen nyere rapport om gul feber i Burkina Faso, Elfenbenskysten eller Ghana er fundet. Hændelserne står, som forrige kørsler besluttede.
+- `dengue-bd`: DGHS' samlede tal efter 1. december er ikke fundet hos The Daily Star eller The Business Standard. `cases` står pr. 1. december.
+- Sri Lankas forside https://www.dengue.health.gov.lk kunne ikke hentes direkte. Hentningsværktøjet er ikke prøvet, fordi det ikke er tilgængeligt i den planlagte kørsel.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Intet nyt.
+
 ## 6. december 2026
 
 ### Kl. 05.20, bred gennemgang
