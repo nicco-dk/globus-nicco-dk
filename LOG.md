@@ -35,6 +35,36 @@
 **Til gennemgang**
 - Intet nyt.
 
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 632 fra 4. december, som er brugt), DGHS' mæslinger (ingen meddelelse nyere end 5. december, som er brugt; dagens tal var ikke ude), WHO SEARO nummer 24 og WHO WPRO nummer 1073 (allerede brugt), ECDC's Public health events (tre nye poster 7. december: kolera i Den Dominikanske Republik, se Nye, botulisme efter behandling med botulinumtoksin i Grækenland, se Usikkert, og oversigten over luftvejsvirus), UKHSA (kun rutineudgivelser), NaTHNaC (intet nyere end 3. december) og Hongkong (intet om smitte). Delene `dengue` (404) og `lk` fejlede. Desuden PAHO's liste over alarmer og opdateringer https://www.paho.org/en/epidemiological-alerts-and-updates (intet efter 4. december), WHO AFRO's side over ugebulletiner https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (uge 41 er fortsat den nyeste), søgning efter Africa CDC's ugentlige rapport (intet nyere fundet), US CDC's Health Alert Network (HAN 00534 fra 4. december, se Ændret), NSW Healths liste over pressemeddelelser https://www.health.nsw.gov.au/news/Pages/default.aspx (se Usikkert), søgning efter nyt om gul feber i Ghana, Elfenbenskysten og Burkina Faso (se Til gennemgang) og https://globus.nicco.dk/konflikter.json (genereret 7. december kl. 16.23 dansk tid).
+
+**Ændret**
+- `maesling-us`: nyt punkt 4. december. US CDC har udsendt sundhedsadvarslen HAN 00534 https://www.cdc.gov/han/php/notices/han00534.html om fortsat smitte med mæslinger: et stort udbrud i flere stater, der begyndte i april 2026, er fortsat i gang i 24 stater, og 2026 har det højeste antal tilfælde i 35 år. Tallene i advarslen (6.943 bekræftede tilfælde pr. 3. december, 43 udbrud) er de samme, som allerede står. Adressen er tilføjet `src`. Siden afviser direkte opslag med 403 og er læst med hentningsværktøjet.
+
+**Nye**
+- `kolera-do`: ECDC https://www.ecdc.europa.eu/en/public-health-events/2026-fwd-00122/2026-12-07 skriver, at Den Dominikanske Republik 3. december meldte ét bekræftet tilfælde af kolera i provinsen La Altagracia, landets første siden 2023, og at 23 mistænkte tilfælde er meldt i 2026 pr. uge 46. Ingen sekundære tilfælde er fundet, og ECDC vurderer risikoen for rejsende fra EU og EØS som lav. Trin `udbrud`, prikken ved Higüey i La Altagracia, som er tæt på turistområdet Punta Cana.
+
+**Urørt**
+- 62 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ng` og `ebola-gb` (17), `kolera`, `kolera-ye` og `mpox` (13), `polio-sy`, `difteri-afro` og `mpox-mo` (14), `chik-ch` og `maesling-am` (20), `cre-eu` og `malaria-pa` (19), `gul-feber-ve` (18), `dengue-fl` og `hanta-ar` (16), `h5n1-us` og `salmonella-eu` (12), `chik-am` og `gul-feber-ss` (11): ingen af de samlede kilder nævner dem med nyt.
+- `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (31) står åbne efter undtagelsen i reglen om `live`, fordi WHO's seneste rapport, DON 624, kalder smitten i WHO's afrikanske region fortsat. Se Til gennemgang.
+- `difteri-ng` (74) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Afvist `IN-PK`: artiklerne handler om angrebet fra militante på mineprojektet Reko Diq i Balochistan, som Pakistans regering beskylder Indiens efterretningstjeneste for at stå bag. Der er ingen rapporterede kampe mellem de to landes styrker, og ophavet er ikke uafhængigt bekræftet (BBC https://www.bbc.co.uk/news/articles/c60rkxvdvp54o , Al Jazeera https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack ).
+- `SY-YE` står fortsat som afventer og venter på ejerens afgørelse i GENNEMGANG.md. Intet godkendt.
+
+**Usikkert**
+- Ebola, mistanke i Australien: NSW Health har 7. december lagt pressemeddelelsen "Possible Ebola case" ud https://www.health.nsw.gov.au/news/Pages/default.aspx , men intet testsvar er fundet hos NSW Health eller i medierne ved denne kørsel (ABC https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576 , newsGP https://www1.racgp.org.au/newsgp/clinical/nsw-man-tested-for-ebola ). Ikke oprettet. Næste kørsel bør se efter svaret.
+- Botulisme i Grækenland: ECDC https://www.ecdc.europa.eu/en/public-health-events/2026-fwd-00119/2026-12-07 melder tre sandsynlige tilfælde af botulisme efter behandling med botulinumtoksin type A i november, fra produkter fra samme firma. Ikke taget med, fordi forgiftninger uden for Danmark kun tages med efter en alarm fra WHO. ECDC nævner i baggrunden seks mistænkte danske tilfælde i 2026, som svarer til `botulisme-dk`. Ingen ændring.
+- `kolera-do`: at patienten er immunsvækket efter en nyretransplantation, har ECDC fra medier, der citerer sundhedsmyndighederne. Det står derfor i `gap`, ikke som fakta.
+- `dengue-bd` og Sri Lankas dagstal: ikke hentet i denne kørsel (hører til kl. 05.20).
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk, og Actions-kørslerne kan ikke læses. Udrulningen følges ved at se, om `DATA_TID` er ændret på https://globus.nicco.dk.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: `gul-feber-gh`, Ghana Health Service sagde 2. november, at udbruddet var bragt under kontrol.
+
 ## 6. december 2026
 
 ### Kl. 05.20, bred gennemgang

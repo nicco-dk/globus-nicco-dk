@@ -67,6 +67,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - `ebola-ke` (6. december, kl. 17.20): WHO's ugentlige situationsrapport for Kenya, uge 48 https://www.afro.who.int/sites/default/files/2026-12/Week%2048%20Situation%20Report.pdf , skriver, at nedtællingen på 42 dage begyndte 12. november. Punkterne 11. og 20. november (ECDC og WHO DON 630) knytter nedtællingen til udskrivningen 11. november. Med 12. november som dag 1 slutter nedtællingen 23. december. Kørslen har ikke rettet de gamle punkter. Afgør: hvilken dato skal bruges, når udbruddet lukkes.
 
+- `gul-feber-gh` (7. december, kl. 17.20): Adomonline skrev 2. november https://www.adomonline.com/ghs-contains-yellow-fever-outbreak-after-four-confirmed-cases/ , at Ghana Health Service siger, at udbruddet af gul feber er bragt under kontrol efter fire bekræftede tilfælde fra september til midten af oktober i Sissala West, Wa West, Etu og Nadowli-Kaleo. Udmeldingen er ikke med i hændelsen, og kørslen har ikke indsat et punkt før seneste punkt (DON 624, 6. november). Hændelsen er 31 dage uden nyt og holdes åben efter undtagelsen i reglen om `live`, fordi DON 624 kalder smitten i regionen fortsat. Afgør: skal `gul-feber-gh` lukkes med henvisning til Ghana Health Service, og gælder undtagelsen fortsat for `gul-feber-bf` og `gul-feber-ci`.
+
 ## Repoet og driften
 
 Ingen åbne punkter.
