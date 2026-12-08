@@ -2,6 +2,42 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 8. december 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 632 fra 4. december, som er brugt), DGHS' mæslinger (ingen meddelelse nyere end 5. december, som er brugt), WHO SEARO nummer 24 og WHO WPRO nummer 1073 (allerede brugt), ECDC's Public health events (intet efter 7. december, som er brugt), UKHSA (kun rutineudgivelser), NaTHNaC (syv nye poster 7. december, se Ændret og Usikkert), CIDRAP (ingen ny hændelse) og Hongkong (et enkelt tilfælde af STEC og legionærsyge, ikke udbrud). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden insp.cd's medieliste https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=4&_fields=date,source_url (situationsrapport 205 er ny), søgning efter Nigerias erklæring om ebola, NSW Healths pressemeddelelse https://www.health.nsw.gov.au/news/Pages/20261208_00.aspx og https://globus.nicco.dk/konflikter.json (genereret 8. december kl. 04.23 dansk tid).
+
+**Ændret**
+- `ebola-drc`: INSP's situationsrapport 205 https://insp.cd/wp-content/uploads/2026/12/SitRep_N205_05-12-2026_corrige_VF.pdf opgør 12.758 bekræftede tilfælde og 6.332 bekræftede dødsfald pr. 5. december, efter 90 nye tilfælde og 43 dødsfald det seneste døgn. Tal pr. provins i `extra`, nyt punkt i forløbet og i grafen. Rapport 205 har erstattet 204 i `src`, fordi punktet 4. december selv bærer adressen til 204. Tallene er læst i PDF'ens tekstlag, og provinserne summerer til totalen.
+- `ebola-ng`: sundhedsminister Muhammad Ali Pate erklærede 7. december Nigeria fri for ebola efter 42 dage uden nye bekræftede tilfælde, regnet fra evakueringen af patienten 26. oktober. `live` er sat til `false` med et punkt i forløbet. Ministeriets egen udmelding er ikke fundet på health.gov.ng eller ncdc.gov.ng, så kilden er ministeriets erklæring gengivet af TVC News https://www.tvcnews.tv/nigeria-declared-ebola-free-after-42-days-without-new-case/ , mærket `, medie`. AP (WCVB https://www.wcvb.com/article/nigerian-government-ebola-free-nov-2026/74628186 ), AFP (Arab News https://www.arabnews.com/world/nigeria-declared-ebola-free-after-no-new-cases-3015590 ) og NaTHNaC https://travelhealthpro.org.uk/rss-outbreaks.php skriver det samme.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 62 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-gb` (18), `kolera`, `kolera-ye` og `mpox` (14), `polio-sy`, `difteri-afro` og `mpox-mo` (15), `chik-ch` og `maesling-am` (21), `cre-eu` og `malaria-pa` (20), `gul-feber-ve` (19), `dengue-fl` og `hanta-ar` (17), `h5n1-us` og `salmonella-eu` (13), `chik-am` og `gul-feber-ss` (12): ingen af de samlede kilder nævner dem med nyt. NaTHNaC's punkt om mæslinger i USA 7. december gentager US CDC's tal pr. 3. december, som allerede står i `maesling-us`.
+- `ebola-gb`: patienten blev ifølge WHO DON 630 udskrevet 18. november. Nedtællingen på 42 dage er ikke slut, og hændelsen står åben.
+- `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (32) står åbne efter undtagelsen i reglen om `live`, fordi WHO's seneste rapport, DON 624, kalder smitten i WHO's afrikanske region fortsat. Punktet om `gul-feber-gh` venter på ejeren i GENNEMGANG.md.
+- `difteri-ng` (75) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Godkendt `GB>UA` (militær støtte): Storbritannien har under Zelenskyjs besøg i London 7. december lovet en ny pakke Storm Shadow-missiler, der skal leveres fra januar (Geopolitiki https://geopolitiki.com/military/uk-new-storm-shadow-missiles-ukraine-burnham/ , ANI via The Tribune https://www.tribuneindia.com/news/world/zelenskyy-hails-fresh-uk-storm-shadow-missiles-major-aid-from-netherlands-and-norway-during-london-visit , UkrMedia News https://ukrmedia.news/en/economics/uk-to-deliver-new-batch-of-storm-shadow-missiles-to-ukraine/ ). Se Usikkert.
+- `SY-YE` står fortsat som afventer og venter på ejerens afgørelse i GENNEMGANG.md. Ingen nye artikler efter 6. december.
+
+**Usikkert**
+- `GB>UA`: artiklerne i stregens `art` (ABC, MercoPress, MyJoyOnline, The Guardian) kunne ikke hentes i kørslen, fordi hentningsværktøjet kun tager adresser fra en søgning, og et direkte opslag blev ikke tilladt. Godkendelsen bygger på tre andre medier, fundet ved søgning. De er uenige om, hvem der meddelte leverancen: UkrMedia News skriver Keir Starmer, mens Geopolitiki og ANI skriver premierminister Andy Burnham. Noten nævner derfor ingen person. Ingen af kilderne oplyser antallet af missiler.
+- Ebola, mistanke i Australien: NSW Health https://www.health.nsw.gov.au/news/Pages/20261208_00.aspx meldte 8. december, at patienten på NSW Biocontainment Centre på Westmead er testet negativ for ebola og positiv for malaria (også ABC https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164 ). Ingen hændelse.
+- Kolera i Somalia: NaTHNaC skriver 7. december efter FN, at 42.000 mistænkte tilfælde af akut vandig diarré er meldt i 2026 med en stigning efter oversvømmelser i det sydlige Somalia. FN's egen udmelding er ikke læst, og tallet er ikke skrevet i `kolera`.
+- Dengue i Peru og Panama og rabies i Thailand (NaTHNaC 7. december) er ikke taget med efter reglen om den almindelige sæson for kendte sygdomme. Tallene er kun læst hos NaTHNaC.
+- `dengue-bd`: DGHS' samlede tal efter 1. december er ikke fundet.
+- Sri Lankas forside https://www.dengue.health.gov.lk kunne ikke hentes direkte, og hentningsværktøjet er ikke prøvet.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Intet nyt.
+
 ## 7. december 2026
 
 ### Kl. 05.20, bred gennemgang
