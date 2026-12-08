@@ -38,6 +38,37 @@
 **Til gennemgang**
 - Intet nyt.
 
+
+### Kl. 17.20, Afrika og Amerika
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 632 fra 4. december, som er brugt), DGHS' mæslinger (ingen meddelelse nyere end 5. december, som er brugt), WHO SEARO nummer 24 (allerede brugt), WHO WPRO nummer 1073 (se Ændret), ECDC's Public health events (to nye poster 8. december, se Ændret og Til gennemgang), UKHSA (kun rutineudgivelser), NaTHNaC (to nye poster 8. december, se Nye og Usikkert), CIDRAP og Hongkong (et udbrud af fnat på et plejehjem, ikke taget med). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden PAHO's liste over epidemiologiske udgivelser https://www.paho.org/en/documents/topics/epidemic-intelligence (situationsrapport 17 om mæslinger 7. december er ny), WHO AFRO's liste over ugebulletiner https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates (uge 41 er fortsat nyeste), Indianas sundhedsministeriums mæslingeside og https://globus.nicco.dk/konflikter.json (genereret 8. december kl. 16.23 dansk tid).
+
+**Ændret**
+- `maesling-am`: PAHO's regionale situationsrapport 17 https://www.paho.org/sites/default/files/2026/12/pahomeaslessitrep17eng.pdf opgør 60.752 bekræftede tilfælde og 90 dødsfald i 17 lande og territorier fra 4. januar til 28. november: Guatemala 34.949, Mexico 14.167, USA 6.943, Peru 3.232 og Canada 1.128. I uge 45 og 46 kom 963 nye tilfælde, heraf 780 i USA, og seks nye dødsfald, alle i USA. Nyt punkt i forløbet og i grafen, landetallene i `extra` er skiftet til rapport 17, og rapporten står først i `src`. Situationsrapport 16 fra 20. november blev ikke brugt af tidligere kørsler.
+- `h9n2-cn`: WHO WPRO nummer 1072 https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261127.pdf og nummer 1073 https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261204.pdf melder hver et nyt tilfælde hos et barn, i Zhejiang (symptomdebut 3. november) og i Guangdong (symptomdebut 15. november). 193 tilfælde siden 2015, heraf 190 i Kina, og 2 dødsfald. To nye punkter, nye tal i `cases` og `extra`. ECDC https://www.ecdc.europa.eu/en/public-health-events/2019-eip-00007/2026-12-08 skriver det samme om Guangdong. Begge udgaver er læst med pdftotext. Tidligere kørsler skrev, at nummer 1072 og 1073 var brugt, men tilfældene stod ikke i hændelsen. `live` står fortsat som `false`, som før.
+- `maesling-us`: Indianas sundhedsministerium meldte 4. december delstatens første mæslingeassocierede dødsfald i det igangværende udbrud, medfødte mæslinger hos en beboer i DeKalb County (gengivet af Indiana Capital Chronicle https://indianacapitalchronicle.com/2026/12/04/indiana-reports-first-measles-death-in-years/ , mærket `, medie`). Seneca Countys sundhedsmyndighed meldte samme dag New Yorks andet mæslingeassocierede dødsfald, et uvaccineret barn, og 159 bekræftede tilfælde i countyet siden sommer (WAMC https://wamc.org/2026-12-04/seneca-county-child-with-measles-dies , `, medie`). To nye punkter. Indianas sundhedsministerium https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/ har 370 kendte tilfælde i delstaten pr. 7. december, skrevet i `extra`. US CDC's tal pr. 3. december står uændret, fordi næste opdatering ikke er ude.
+
+**Nye**
+- `nipah-in`: mistanke om Nipah i distriktet Jagtial i Telangana, Indien. Telanganas sundhedsdirektorat udsendte 6. december et råd om forebyggelse efter sygdomstilfælde i landsbyerne Atmakur og Raikal hos personer, der havde drukket palmesaft, og den indiske regering har sendt et nationalt udrykningshold (Telangana Today https://telanganatoday.com/telangana-on-high-alert-after-nipah-case-centre-deploys-outbreak-response-team og The South First https://thesouthfirst.com/telangana/telangana-issues-nipah-virus-advisory-in-jagtial-after-illnesses-linked-to-palm-toddy-consumption , begge `, medie`). NaTHNaC https://travelhealthpro.org.uk/rss-outbreaks.php skriver 8. december, at Nipah er meldt i Telangana pr. 2. december. Trinnet er `mistanke`, fordi ingen myndigheds egen meddelelse med laboratoriebekræftelse er fundet, og `gap` siger det.
+
+**Urørt**
+- 61 hændelser uden nyt i kilderne. WHO AFRO's ugebulletin for uge 41 er fortsat den nyeste, så `difteri-ng` (75 dage), `difteri-afro`, `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (32 dage) står åbne efter undtagelsen i reglen om `live`, som i morges.
+- Kontrollen gav ingen advarsel om tal i `cases` uden opgørelsesdato i denne kørsel, så vagtplanens punkt om tre sådanne hændelser havde intet at tage fat på.
+
+**Mediesporet**
+- Afvist `AE-SD`: artiklerne handler om Human Rights Watchs rapport om, at De Forenede Arabiske Emirater har trænet colombianske lejesoldater til at kæmpe for RSF-militsen i Sudan, og om Emiraternes udtræden af Quad-gruppen, ikke om kampe mellem Emiraternes og Sudans styrker (Al Jazeera https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know , NPR https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds ).
+- `SY-YE` står fortsat som afventer og venter på ejerens afgørelse i GENNEMGANG.md. Ingen nye artikler efter 6. december.
+
+**Usikkert**
+- `maesling-us`: Indianas og Seneca Countys egne meddelelser om dødsfaldene er ikke fundet, så kilderne er medier, der gengiver dem. Indiana Capital Chronicle afviser direkte opslag (403) og er læst med hentningsværktøjet. Capital Chronicle skriver "beboer", Good Morning America "spædbarn", så punktet nævner ikke alderen.
+- Kolera i Mozambique: NaTHNaC skriver 8. december 8.479 mistænkte tilfælde og 81 dødsfald i ni provinser i 2026 pr. 22. november. Mozambiques egen opgørelse er ikke læst, og tallet er ikke skrevet i `kolera`.
+- Africa CDC's ugerapport er ikke fundet ved søgning i kørslen.
+- `dengue-bd`: DGHS' dashboard svarer fortsat 404.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk, fordi add_repo ikke findes i kørslen.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: meningokoksygdom i Usbekistan (ECDC 8. december, ikke taget med) og `nipah-in` (oprettet som mistanke på medier og NaTHNaC).
+
 ## 7. december 2026
 
 ### Kl. 05.20, bred gennemgang

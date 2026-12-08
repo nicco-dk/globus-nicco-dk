@@ -69,6 +69,10 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - `gul-feber-gh` (7. december, kl. 17.20): Adomonline skrev 2. november https://www.adomonline.com/ghs-contains-yellow-fever-outbreak-after-four-confirmed-cases/ , at Ghana Health Service siger, at udbruddet af gul feber er bragt under kontrol efter fire bekræftede tilfælde fra september til midten af oktober i Sissala West, Wa West, Etu og Nadowli-Kaleo. Udmeldingen er ikke med i hændelsen, og kørslen har ikke indsat et punkt før seneste punkt (DON 624, 6. november). Hændelsen er 31 dage uden nyt og holdes åben efter undtagelsen i reglen om `live`, fordi DON 624 kalder smitten i regionen fortsat. Afgør: skal `gul-feber-gh` lukkes med henvisning til Ghana Health Service, og gælder undtagelsen fortsat for `gul-feber-bf` og `gul-feber-ci`.
 
+- Meningokoksygdom i Usbekistan (8. december, kl. 17.20): ECDC https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00040/2026-12-08 skriver efter medier 15. november, at Usbekistan har registreret 354 tilfælde af invasiv meningokoksygdom i Tasjkent, heraf 24 dødsfald, fra januar til september 2026 mod 10 i samme periode i 2025. 341 af tilfældene var hos børn under 14 år. Tilfældene toppede 12. til 18. februar og faldt gennem april, og serogruppen er ikke oplyst. ECDC kalder hændelsen aktiv, men tallene kommer fra medier, og toppen var i februar. Kørslen har ikke oprettet en hændelse. Afgør: ny hændelse (fx `meningokok-uz`, trinnet `udbrud` med ECDC som kilde), eller ingen.
+
+- `nipah-in` (8. december, kl. 17.20): ny hændelse med trinnet `mistanke` efter Telanganas sundhedsdirektorats råd 6. december om Nipah i distriktet Jagtial, gengivet af Telangana Today og The South First, og NaTHNaC 8. december https://travelhealthpro.org.uk/rss-outbreaks.php , der skriver, at Nipah er meldt i Telangana pr. 2. december. Ingen myndigheds egen meddelelse med laboratoriebekræftelse eller antal tilfælde er fundet. Afgør: skal hændelsen stå som mistanke, til en myndighed bekræfter, eller fjernes.
+
 ## Repoet og driften
 
 Ingen åbne punkter.
