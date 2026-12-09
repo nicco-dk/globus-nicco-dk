@@ -2,6 +2,43 @@
 
 Én post pr. kørsel, nyeste øverst. Formatet står i `OPDATERING.md`.
 
+## 9. december 2026
+
+### Kl. 05.20, bred gennemgang
+
+**Gennemgået:** Kildescriptet: WHO DON (ingen nyere end DON 632 fra 4. december, som er brugt), DGHS' mæslinger (ingen meddelelse nyere end 5. december, som er brugt), WHO SEARO nummer 24 og WHO WPRO nummer 1073 (allerede brugt), ECDC's Public health events (intet efter 8. december, som er brugt), UKHSA (kun rutineudgivelser), NaTHNaC (intet nyere end 8. december, som er brugt), CIDRAP (ingen ny hændelse) og Hongkong (intet nyt efter fnat på et plejehjem 8. december). Delene `dengue` (404), `lk` og `ont` fejlede. Desuden insp.cd's medieliste https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=4&_fields=date,source_url (situationsrapport 206 er ny, se Ændret), Statens Serum Instituts liste over sygdomsudbrud https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud (fortsat redigeret 4. december, intet nyt), DK-VET's nyheder https://dkvet.dk/nyheder/ (intet nyt), DGHS' denguetal gengivet af The Business Standard, The Daily Star og bdnews24 (se Usikkert) og https://globus.nicco.dk/konflikter.json (genereret 9. december kl. 04.23 dansk tid).
+
+**Ændret**
+- `ebola-drc`: INSP's situationsrapport 206 https://insp.cd/wp-content/uploads/2026/12/SitRep_N206_06-12-2026_VF-1.pdf opgør 12.840 bekræftede tilfælde og 6.384 bekræftede dødsfald pr. 6. december, efter 82 nye tilfælde og 52 dødsfald det seneste døgn (49 i Nordkivu, 32 i Ituri og 1 i Haut-Uélé, 36 af dødsfaldene i lokalsamfundet). 970 patienter i isolation og 3.612 raske. Tal pr. provins i `extra`, nyt punkt i forløbet og i grafen. Rapport 206 har erstattet 205 i `src`, fordi punktet 5. december selv bærer adressen til 205. Tallene er læst i PDF'ens tekstlag, provinserne summerer til totalen, og totalen er rapport 205 plus døgnets tal.
+
+**Nye**
+- Ingen.
+
+**Urørt**
+- 64 hændelser uden nyt i kilderne.
+- Rundtur (dage siden seneste punkt): `ebola-ke` (10), `kolera`, `kolera-ye` og `mpox` (15), `polio-sy`, `difteri-afro` og `mpox-mo` (16), `chik-ch` og `malaria-pa` (22 og 21), `cre-eu` (21), `gul-feber-ve` (20), `ebola-gb` (19), `dengue-fl` og `hanta-ar` (18), `h5n1-us` og `salmonella-eu` (14), `chik-am` og `gul-feber-ss` (13): ingen af de samlede kilder nævner dem med nyt.
+- `gul-feber-bf`, `gul-feber-ci` og `gul-feber-gh` (33) står åbne efter undtagelsen i reglen om `live`, fordi WHO's seneste rapport, DON 624, kalder smitten i WHO's afrikanske region fortsat. Punktet om `gul-feber-gh` venter på ejeren i GENNEMGANG.md.
+- `difteri-ng` (76) og `difteri-afro` står åbne efter undtagelsen i reglen om `live`, fordi WHO AFRO's ugebulletin for uge 41 fortsat er den nyeste, der er fundet.
+
+**Mediesporet**
+- Afvist `AU-ZA`: artiklerne handler om angrebet på mineprojektet Reko Diq i Pakistan, hvor en australsk og to sydafrikanske ansatte var blandt de dræbte (Arab News efter Reuters https://www.arabnews.com/world/it-was-like-doomsday-survivors-recount-deadly-attack-on-barricks-pakistan-mine-3015672 , The Jakarta Post efter AFP http://www.thejakartapost.com/world/2026/12/06/eight-civilians-killed-in-pakistan-mine-attack-including-three-foreigners ).
+- Afvist `AU-CA`: samme angreb. Australien er nævnt som et offers hjemland og Canada som mineselskabet Barricks hjemland (NPR efter AP https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8 , The Jakarta Post efter AFP).
+- Afvist `JO-SO`: artiklerne handler om kampe i Baidoa mellem Somalias regeringsstyrker og styrker loyale over for den afsatte leder af delstaten South West. Jordan nævnes ikke (Los Angeles Times efter AP https://www.latimes.com/world-nation/story/2026-12-08/fighting-in-somalia-city-enters-third-day-as-wounded-reach-hospital-in-wheelbarrows , Arab News https://www.arabnews.com/world/somali-anti-government-forces-seize-much-of-key-city-after-days-of-clashes-3015697 ).
+- Afvist `IR-QA` på ny (forrige afvisning 30. oktober var udløbet): artiklerne handler om et iransk angreb 7. december på et qatarsk LNG-tankskib i Golfen, som Qatar lægger Iran til last. Et angreb på et civilt handelsskib er ikke kampe mellem landenes styrker efter ejerens afgørelse 13. oktober (Euronews https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality , The Wall Street Journal https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b ). Se Usikkert.
+- `FR>UA` (militær støtte) står fortsat som afventer, se Usikkert.
+- `SY-YE` står fortsat som afventer og venter på ejerens afgørelse i GENNEMGANG.md.
+
+**Usikkert**
+- `FR>UA`: Anadolu https://aa.com.tr/en/europe/french-troops-training-ukrainian-forces-inside-ukraine-report/4126940 og Fox News https://www.foxnews.com/world/french-troops-secretly-deployed-ukraine-ex-nato-chief-praises-macrons-guts skriver 16. og 17. november, at en lille fransk styrke uden kamprolle træner ukrainsk personel og vedligeholder udstyr i Ukraine. Begge gengiver samme anonyme kilde i lokale medier, så de tæller som én kilde. De to andre artikler i stregens `art` (Kyiv Post om Marine Le Pen, Euronews om Teddy Riner) handler ikke om leverancer. Ingen nye franske leverancer inden for 30 dage er fundet ved søgning. Ikke godkendt og ikke afvist.
+- `IR-QA`: Euronews skriver "Iranian forces attacked a Qatari LNG tanker". Afvisningen bygger på, at målet var et civilt skib, ikke på tvivl om ophavet.
+- `dengue-bd`: DGHS' tal gengives forskelligt. The Business Standard https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-540-2-more-die-1627206 og The Daily Star https://www.thedailystar.net/news/healthcare/disease/news/two-more-die-dengue-792-hospitalised-24-hours-4355761 har begge 540 dødsfald pr. 8. december, men 184.402 og 188.062 tilfælde. bdnews24 https://bdnews24.com/health/gy4l3acb3p har 186.432 tilfælde og 537 dødsfald pr. 6. december, hvilket passer med The Daily Star. Hændelsen er ikke ændret, se Til gennemgang.
+- Sri Lankas forside https://www.dengue.health.gov.lk gav ingen tekst ved direkte opslag. Hentningsværktøjet er ikke prøvet.
+- Robert Koch Instituts Epidemiologisches Bulletin, RIVM og WHO EMRO er ikke læst i denne kørsel.
+- Kørslen arbejder fortsat gennem mikkelnicco/globus-nicco-dk, fordi add_repo ikke findes i kørslen, og nicco-dk/globus-nicco-dk er ikke givet til kørslen.
+
+**Til gennemgang**
+- Nyt i GENNEMGANG.md: `dengue-bd` (The Business Standards samlede tilfældetal ligger under The Daily Stars og bdnews24's).
+
 ## 8. december 2026
 
 ### Kl. 05.20, bred gennemgang

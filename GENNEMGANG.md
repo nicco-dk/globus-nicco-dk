@@ -73,6 +73,8 @@ Alle punkter fra 13. oktober er afgjort af ejeren i svararket samme aften og fje
 
 - `nipah-in` (8. december, kl. 17.20): ny hændelse med trinnet `mistanke` efter Telanganas sundhedsdirektorats råd 6. december om Nipah i distriktet Jagtial, gengivet af Telangana Today og The South First, og NaTHNaC 8. december https://travelhealthpro.org.uk/rss-outbreaks.php , der skriver, at Nipah er meldt i Telangana pr. 2. december. Ingen myndigheds egen meddelelse med laboratoriebekræftelse eller antal tilfælde er fundet. Afgør: skal hændelsen stå som mistanke, til en myndighed bekræfter, eller fjernes.
 
+- `dengue-bd` (9. december, kl. 05.20): DGHS' samlede antal tilfælde gengives forskelligt. The Business Standard https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-540-2-more-die-1627206 skriver 184.402 pr. 8. december (183.505 pr. 7. december), mens The Daily Star https://www.thedailystar.net/news/healthcare/disease/news/two-more-die-dengue-792-hospitalised-24-hours-4355761 skriver 188.062 pr. 8. december, og bdnews24 https://bdnews24.com/health/gy4l3acb3p 186.432 pr. 6. december. Dødstallet (540 pr. 8. december) er det samme. The Daily Stars og bdnews24's tal hænger sammen med de daglige indlæggelser, The Business Standards gør ikke. Grafen og `cases` bygger på The Business Standard (182.554 pr. 1. december). Kørslen har ikke ændret hændelsen. Afgør: hvilket medie skal bruges til tilfældetallet, og skal ældre punkter rettes.
+
 ## Repoet og driften
 
 Ingen åbne punkter.
